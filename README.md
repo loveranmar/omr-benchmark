@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="OMR Benchmark — measured properly. Sheetly 96.4, Audiveris 88.4, oemer 38.5" width="900" />
+</p>
+
 <h1 align="center">OMR Benchmark</h1>
 
 <p align="center">
