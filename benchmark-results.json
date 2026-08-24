@@ -1,0 +1,2332 @@
+{
+ "benchmark": "Sheetly OMR benchmark",
+ "metric": "strict F1 (pitch + onset + duration all correct)",
+ "runs": {
+  "sheetly": {
+   "date": "2026-08-22",
+   "build": "production recognition pipeline, August 2026",
+   "configuration": "LLM and vision passes disabled, so runs are deterministic. Those passes read title metadata and guess the instrument; they do not read notes."
+  },
+  "audiveris": {
+   "date": "2026-07-15",
+   "version": "5.11.0",
+   "olimpic_note": "same 60 systems, same scorer"
+  },
+  "oemer": {
+   "date": "2026-07-15",
+   "version": "0.1.x"
+  }
+ },
+ "note": "Competitor versions are pinned and unchanged since their run. Inputs were byte-identical on the clean suite; on the photographed suite the competitor runner was staged with page one of each piece only, which is why every published figure scores page one for every engine.",
+ "suites": {
+  "clean31": [
+   {
+    "slug": "repeats-melody",
+    "description": "monophonic melody with ||: :|| and 1st/2nd endings",
+    "gt_notes": 103,
+    "sheetly": 1.0,
+    "audiveris": 0.975,
+    "oemer": 0.748,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 103
+    },
+    "audiveris_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 0.951,
+     "note_f1": 0.975,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.938,
+     "omr_notes": 98
+    },
+    "oemer_detail": {
+     "strict_precision": 0.748,
+     "strict_recall": 0.748,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.125,
+     "omr_notes": 103
+    }
+   },
+   {
+    "slug": "fiddle-strathspey",
+    "description": "fiddle tune with repeat barlines",
+    "gt_notes": 192,
+    "sheetly": 0.927,
+    "audiveris": 0.822,
+    "oemer": 0.611,
+    "sheetly_detail": {
+     "strict_precision": 0.927,
+     "strict_recall": 0.927,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.889,
+     "omr_notes": 192
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.826,
+     "strict_recall": 0.818,
+     "note_f1": 0.984,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.778,
+     "omr_notes": 190
+    },
+    "oemer_detail": {
+     "strict_precision": 0.608,
+     "strict_recall": 0.615,
+     "note_f1": 0.995,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.37,
+     "omr_notes": 194
+    }
+   },
+   {
+    "slug": "bach-bwv66.6",
+    "description": "4-voice chorale (4 staves/system)",
+    "gt_notes": 165,
+    "sheetly": 1.0,
+    "audiveris": 1.0,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 165
+    },
+    "audiveris_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 165
+    }
+   },
+   {
+    "slug": "joplin-maple-leaf",
+    "description": "two-hand ragtime piano (advanced)",
+    "gt_notes": 518,
+    "sheetly": 1.0,
+    "audiveris": 0.92,
+    "oemer": 0.723,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 518
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.919,
+     "strict_recall": 0.921,
+     "note_f1": 0.939,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.724,
+     "omr_notes": 519
+    },
+    "oemer_detail": {
+     "strict_precision": 0.725,
+     "strict_recall": 0.722,
+     "note_f1": 0.944,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.207,
+     "omr_notes": 516
+    }
+   },
+   {
+    "slug": "schoenberg-op19-2",
+    "description": "atonal piano \u2014 accidentals everywhere (extreme)",
+    "gt_notes": 102,
+    "sheetly": 1.0,
+    "audiveris": 0.752,
+    "oemer": 0.529,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 102
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.76,
+     "strict_recall": 0.745,
+     "note_f1": 0.752,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.556,
+     "omr_notes": 100
+    },
+    "oemer_detail": {
+     "strict_precision": 0.529,
+     "strict_recall": 0.529,
+     "note_f1": 0.706,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.111,
+     "omr_notes": 102
+    }
+   },
+   {
+    "slug": "beethoven-grosse-fuge",
+    "description": "Grosse Fuge string quartet \u2014 dense 4-part (extreme)",
+    "gt_notes": 174,
+    "sheetly": 1.0,
+    "audiveris": 0.945,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 174
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.953,
+     "strict_recall": 0.937,
+     "note_f1": 0.968,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.913,
+     "omr_notes": 171
+    }
+   },
+   {
+    "slug": "mozart-k155-2",
+    "description": "quartet slow mvt \u2014 triplets + graces",
+    "gt_notes": 258,
+    "sheetly": 1.0,
+    "audiveris": 0.922,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 258
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.926,
+     "strict_recall": 0.919,
+     "note_f1": 0.957,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.769,
+     "omr_notes": 256
+    }
+   },
+   {
+    "slug": "mozart-k458-1",
+    "description": "Hunt quartet opener \u2014 6/8 with pickup",
+    "gt_notes": 257,
+    "sheetly": 1.0,
+    "audiveris": 0.996,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 257
+    },
+    "audiveris_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 0.992,
+     "note_f1": 0.996,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.882,
+     "omr_notes": 255
+    }
+   },
+   {
+    "slug": "beethoven-op18n1-1",
+    "description": "long sonata-form quartet mvt",
+    "gt_notes": 215,
+    "sheetly": 0.953,
+    "audiveris": 0.943,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 0.958,
+     "strict_recall": 0.949,
+     "note_f1": 0.981,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.95,
+     "omr_notes": 213
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.957,
+     "strict_recall": 0.93,
+     "note_f1": 0.958,
+     "staff_acc": 0.995,
+     "spell_acc": 1.0,
+     "measure_exact": 0.85,
+     "omr_notes": 209
+    }
+   },
+   {
+    "slug": "haydn-op74n1-1",
+    "description": "classical quartet allegro",
+    "gt_notes": 198,
+    "sheetly": 1.0,
+    "audiveris": 0.964,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 198
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.979,
+     "strict_recall": 0.949,
+     "note_f1": 0.974,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.714,
+     "omr_notes": 192
+    }
+   },
+   {
+    "slug": "chopin-mazurka06-2",
+    "description": "mazurka \u2014 ornamented romantic piano",
+    "gt_notes": 359,
+    "sheetly": 0.911,
+    "audiveris": 0.966,
+    "oemer": 0.497,
+    "sheetly_detail": {
+     "strict_precision": 0.911,
+     "strict_recall": 0.911,
+     "note_f1": 0.947,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.583,
+     "omr_notes": 359
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.975,
+     "strict_recall": 0.958,
+     "note_f1": 0.978,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.861,
+     "omr_notes": 353
+    },
+    "oemer_detail": {
+     "strict_precision": 0.497,
+     "strict_recall": 0.496,
+     "note_f1": 0.591,
+     "staff_acc": 0.096,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 358
+    }
+   },
+   {
+    "slug": "schubert-lindenbaum",
+    "description": "lied \u2014 triplet accompaniment, key change, lyrics",
+    "gt_notes": 342,
+    "sheetly": 1.0,
+    "audiveris": 0.98,
+    "oemer": 0.486,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.611,
+     "omr_notes": 342
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.98,
+     "strict_recall": 0.98,
+     "note_f1": 1.0,
+     "staff_acc": 0.994,
+     "spell_acc": 1.0,
+     "measure_exact": 0.5,
+     "omr_notes": 342
+    },
+    "oemer_detail": {
+     "strict_precision": 0.487,
+     "strict_recall": 0.485,
+     "note_f1": 0.843,
+     "staff_acc": 0.361,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 341
+    }
+   },
+   {
+    "slug": "schumann-dichterliebe-2",
+    "description": "lied with pickup + lyrics",
+    "gt_notes": 254,
+    "sheetly": 0.958,
+    "audiveris": 0.759,
+    "oemer": 0.443,
+    "sheetly_detail": {
+     "strict_precision": 0.979,
+     "strict_recall": 0.937,
+     "note_f1": 0.978,
+     "staff_acc": 0.992,
+     "spell_acc": 1.0,
+     "measure_exact": 0.556,
+     "omr_notes": 243
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.828,
+     "strict_recall": 0.701,
+     "note_f1": 0.844,
+     "staff_acc": 0.972,
+     "spell_acc": 1.0,
+     "measure_exact": 0.556,
+     "omr_notes": 215
+    },
+    "oemer_detail": {
+     "strict_precision": 0.453,
+     "strict_recall": 0.433,
+     "note_f1": 0.696,
+     "staff_acc": 0.409,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 243
+    }
+   },
+   {
+    "slug": "schumann-op41n1-3",
+    "description": "quartet mvt in cut time w/ meter change",
+    "gt_notes": 151,
+    "sheetly": 0.98,
+    "audiveris": 0.99,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 0.98,
+     "strict_recall": 0.98,
+     "note_f1": 0.98,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.824,
+     "omr_notes": 151
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.993,
+     "strict_recall": 0.987,
+     "note_f1": 0.99,
+     "staff_acc": 0.993,
+     "spell_acc": 1.0,
+     "measure_exact": 0.882,
+     "omr_notes": 150
+    }
+   },
+   {
+    "slug": "clara-polonaise-op1n1",
+    "description": "romantic piano polonaise w/ key change",
+    "gt_notes": 508,
+    "sheetly": 0.911,
+    "audiveris": 0.726,
+    "oemer": 0.436,
+    "sheetly_detail": {
+     "strict_precision": 0.915,
+     "strict_recall": 0.907,
+     "note_f1": 0.947,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.739,
+     "omr_notes": 504
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.727,
+     "strict_recall": 0.724,
+     "note_f1": 0.832,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.565,
+     "omr_notes": 506
+    },
+    "oemer_detail": {
+     "strict_precision": 0.438,
+     "strict_recall": 0.435,
+     "note_f1": 0.9,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.174,
+     "omr_notes": 505
+    }
+   },
+   {
+    "slug": "clara-op17-3",
+    "description": "piano trio mvt in 6/8",
+    "gt_notes": 276,
+    "sheetly": 0.926,
+    "audiveris": 0.731,
+    "oemer": 0.241,
+    "sheetly_detail": {
+     "strict_precision": 0.927,
+     "strict_recall": 0.924,
+     "note_f1": 0.966,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.786,
+     "omr_notes": 275
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.766,
+     "strict_recall": 0.699,
+     "note_f1": 0.837,
+     "staff_acc": 0.073,
+     "spell_acc": 1.0,
+     "measure_exact": 0.5,
+     "omr_notes": 252
+    },
+    "oemer_detail": {
+     "strict_precision": 0.244,
+     "strict_recall": 0.239,
+     "note_f1": 0.768,
+     "staff_acc": 0.015,
+     "spell_acc": 0.985,
+     "measure_exact": 0.062,
+     "omr_notes": 271
+    }
+   },
+   {
+    "slug": "weber-concertino",
+    "description": "clarinet concertino \u2014 3 meters, 2 keys, runs",
+    "gt_notes": 337,
+    "sheetly": 0.994,
+    "audiveris": 0.936,
+    "oemer": 0.521,
+    "sheetly_detail": {
+     "strict_precision": 0.994,
+     "strict_recall": 0.994,
+     "note_f1": 0.994,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.85,
+     "omr_notes": 337
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.935,
+     "strict_recall": 0.938,
+     "note_f1": 0.978,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.7,
+     "omr_notes": 338
+    },
+    "oemer_detail": {
+     "strict_precision": 0.536,
+     "strict_recall": 0.507,
+     "note_f1": 0.723,
+     "staff_acc": 0.409,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 319
+    }
+   },
+   {
+    "slug": "verdi-la-donna",
+    "description": "aria in 3/8 with lyrics",
+    "gt_notes": 370,
+    "sheetly": 0.996,
+    "audiveris": 0.814,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 0.995,
+     "strict_recall": 0.997,
+     "note_f1": 0.996,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.971,
+     "omr_notes": 371
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.814,
+     "strict_recall": 0.814,
+     "note_f1": 0.968,
+     "staff_acc": 0.223,
+     "spell_acc": 1.0,
+     "measure_exact": 0.686,
+     "omr_notes": 370
+    }
+   },
+   {
+    "slug": "cpebach-h186",
+    "description": "galant keyboard piece",
+    "gt_notes": 300,
+    "sheetly": 0.84,
+    "audiveris": 0.894,
+    "oemer": 0.397,
+    "sheetly_detail": {
+     "strict_precision": 0.84,
+     "strict_recall": 0.84,
+     "note_f1": 0.98,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.5,
+     "omr_notes": 300
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.904,
+     "strict_recall": 0.883,
+     "note_f1": 0.948,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.5,
+     "omr_notes": 293
+    },
+    "oemer_detail": {
+     "strict_precision": 0.395,
+     "strict_recall": 0.4,
+     "note_f1": 0.821,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.167,
+     "omr_notes": 304
+    }
+   },
+   {
+    "slug": "beach-prayer",
+    "description": "choral + piano \u2014 lyrics everywhere",
+    "gt_notes": 263,
+    "sheetly": 0.902,
+    "audiveris": 0.941,
+    "oemer": 0.127,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 0.821,
+     "note_f1": 0.902,
+     "staff_acc": 0.861,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 216
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.939,
+     "strict_recall": 0.943,
+     "note_f1": 0.975,
+     "staff_acc": 0.992,
+     "spell_acc": 1.0,
+     "measure_exact": 0.429,
+     "omr_notes": 264
+    },
+    "oemer_detail": {
+     "strict_precision": 0.138,
+     "strict_recall": 0.118,
+     "note_f1": 0.422,
+     "staff_acc": 0.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 225
+    }
+   },
+   {
+    "slug": "handel-lascia",
+    "description": "aria \u2014 meter + key change, lyrics",
+    "gt_notes": 175,
+    "sheetly": 0.974,
+    "audiveris": 0.959,
+    "oemer": 0.529,
+    "sheetly_detail": {
+     "strict_precision": 0.977,
+     "strict_recall": 0.971,
+     "note_f1": 0.991,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.938,
+     "omr_notes": 174
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.982,
+     "strict_recall": 0.937,
+     "note_f1": 0.971,
+     "staff_acc": 0.994,
+     "spell_acc": 1.0,
+     "measure_exact": 0.688,
+     "omr_notes": 167
+    },
+    "oemer_detail": {
+     "strict_precision": 0.532,
+     "strict_recall": 0.526,
+     "note_f1": 0.736,
+     "staff_acc": 0.228,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 173
+    }
+   },
+   {
+    "slug": "luca-gloria",
+    "description": "medieval gloria \u2014 3 meter changes",
+    "gt_notes": 231,
+    "sheetly": 0.983,
+    "audiveris": 0.961,
+    "oemer": 0.357,
+    "sheetly_detail": {
+     "strict_precision": 0.983,
+     "strict_recall": 0.983,
+     "note_f1": 0.983,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.912,
+     "omr_notes": 231
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.961,
+     "strict_recall": 0.961,
+     "note_f1": 0.974,
+     "staff_acc": 0.991,
+     "spell_acc": 1.0,
+     "measure_exact": 0.853,
+     "omr_notes": 231
+    },
+    "oemer_detail": {
+     "strict_precision": 0.355,
+     "strict_recall": 0.359,
+     "note_f1": 0.387,
+     "staff_acc": 0.964,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 234
+    }
+   },
+   {
+    "slug": "aloha-oe",
+    "description": "song with pickup, many staves",
+    "gt_notes": 115,
+    "sheetly": 1.0,
+    "audiveris": 1.0,
+    "oemer": 0.47,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 115
+    },
+    "audiveris_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 115
+    },
+    "oemer_detail": {
+     "strict_precision": 0.47,
+     "strict_recall": 0.47,
+     "note_f1": 0.748,
+     "staff_acc": 0.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 115
+    }
+   },
+   {
+    "slug": "foster-leadsheet",
+    "description": "lead sheet \u2014 melody + lyrics",
+    "gt_notes": 95,
+    "sheetly": 1.0,
+    "audiveris": 0.288,
+    "oemer": 0.821,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 95
+    },
+    "audiveris_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 0.168,
+     "note_f1": 0.288,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.2,
+     "omr_notes": 16
+    },
+    "oemer_detail": {
+     "strict_precision": 0.821,
+     "strict_recall": 0.821,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.171,
+     "omr_notes": 95
+    }
+   },
+   {
+    "slug": "palestrina-agnus",
+    "description": "renaissance 5-voice mass mvt",
+    "gt_notes": 97,
+    "sheetly": 1.0,
+    "audiveris": 0.901,
+    "oemer": 0.29,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 97
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.915,
+     "strict_recall": 0.887,
+     "note_f1": 0.901,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.4,
+     "omr_notes": 94
+    },
+    "oemer_detail": {
+     "strict_precision": 0.292,
+     "strict_recall": 0.289,
+     "note_f1": 0.342,
+     "staff_acc": 0.071,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 96
+    }
+   },
+   {
+    "slug": "ryans-jig",
+    "description": "6/8 jig with repeats",
+    "gt_notes": 119,
+    "sheetly": 0.874,
+    "audiveris": 0.93,
+    "oemer": 0.569,
+    "sheetly_detail": {
+     "strict_precision": 0.874,
+     "strict_recall": 0.874,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.833,
+     "omr_notes": 119
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.972,
+     "strict_recall": 0.891,
+     "note_f1": 0.947,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.722,
+     "omr_notes": 109
+    },
+    "oemer_detail": {
+     "strict_precision": 0.567,
+     "strict_recall": 0.571,
+     "note_f1": 0.954,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.389,
+     "omr_notes": 120
+    }
+   },
+   {
+    "slug": "ryans-hornpipe",
+    "description": "dotted hornpipe with repeats",
+    "gt_notes": 123,
+    "sheetly": 0.992,
+    "audiveris": 0.992,
+    "oemer": 0.526,
+    "sheetly_detail": {
+     "strict_precision": 0.992,
+     "strict_recall": 0.992,
+     "note_f1": 0.992,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.944,
+     "omr_notes": 123
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.992,
+     "strict_recall": 0.992,
+     "note_f1": 0.992,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.944,
+     "omr_notes": 123
+    },
+    "oemer_detail": {
+     "strict_precision": 0.524,
+     "strict_recall": 0.528,
+     "note_f1": 0.939,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.111,
+     "omr_notes": 124
+    }
+   },
+   {
+    "slug": "oneills-tune",
+    "description": "O'Neill's collection tune (pinned GT)",
+    "gt_notes": 133,
+    "sheetly": 0.925,
+    "audiveris": 0.773,
+    "oemer": 0.33,
+    "sheetly_detail": {
+     "strict_precision": 0.925,
+     "strict_recall": 0.925,
+     "note_f1": 0.97,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.885,
+     "omr_notes": 133
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.876,
+     "strict_recall": 0.692,
+     "note_f1": 0.84,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.077,
+     "omr_notes": 105
+    },
+    "oemer_detail": {
+     "strict_precision": 0.328,
+     "strict_recall": 0.331,
+     "note_f1": 0.876,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.038,
+     "omr_notes": 134
+    }
+   },
+   {
+    "slug": "airds-air",
+    "description": "Aird's Airs highland tune (pinned GT)",
+    "gt_notes": 84,
+    "sheetly": 0.988,
+    "audiveris": 0.812,
+    "oemer": 0.852,
+    "sheetly_detail": {
+     "strict_precision": 0.988,
+     "strict_recall": 0.988,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.944,
+     "omr_notes": 84
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.827,
+     "strict_recall": 0.798,
+     "note_f1": 0.958,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.833,
+     "omr_notes": 81
+    },
+    "oemer_detail": {
+     "strict_precision": 0.847,
+     "strict_recall": 0.857,
+     "note_f1": 0.994,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.389,
+     "omr_notes": 85
+    }
+   },
+   {
+    "slug": "essen-altdeu",
+    "description": "Essen folksong \u2014 old German (pinned GT)",
+    "gt_notes": 60,
+    "sheetly": 0.917,
+    "audiveris": 0.878,
+    "oemer": 0.65,
+    "sheetly_detail": {
+     "strict_precision": 0.917,
+     "strict_recall": 0.917,
+     "note_f1": 0.917,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.818,
+     "omr_notes": 60
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.857,
+     "strict_recall": 0.9,
+     "note_f1": 0.894,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.773,
+     "omr_notes": 63
+    },
+    "oemer_detail": {
+     "strict_precision": 0.65,
+     "strict_recall": 0.65,
+     "note_f1": 0.917,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.045,
+     "omr_notes": 60
+    }
+   },
+   {
+    "slug": "essen-ballad",
+    "description": "Essen folksong \u2014 ballad (pinned GT)",
+    "gt_notes": 36,
+    "sheetly": 0.944,
+    "audiveris": 0.944,
+    "oemer": 0.767,
+    "sheetly_detail": {
+     "strict_precision": 0.944,
+     "strict_recall": 0.944,
+     "note_f1": 0.944,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.889,
+     "omr_notes": 36
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.944,
+     "strict_recall": 0.944,
+     "note_f1": 0.944,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.889,
+     "omr_notes": 36
+    },
+    "oemer_detail": {
+     "strict_precision": 0.757,
+     "strict_recall": 0.778,
+     "note_f1": 0.932,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.667,
+     "omr_notes": 37
+    }
+   }
+  ],
+  "photo31": [
+   {
+    "slug": "repeats-melody",
+    "gt_notes": 103,
+    "sheetly": 1.0,
+    "audiveris": 0.975,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 103
+    },
+    "audiveris_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 0.951,
+     "note_f1": 0.975,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.938,
+     "omr_notes": 98
+    }
+   },
+   {
+    "slug": "fiddle-strathspey",
+    "gt_notes": 192,
+    "sheetly": 1.0,
+    "audiveris": 0.278,
+    "oemer": 0.005,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 192
+    },
+    "audiveris_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 0.161,
+     "note_f1": 0.278,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.185,
+     "omr_notes": 31
+    },
+    "oemer_detail": {
+     "strict_precision": 0.005,
+     "strict_recall": 0.005,
+     "note_f1": 0.536,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 192
+    }
+   },
+   {
+    "slug": "bach-bwv66.6",
+    "gt_notes": 165,
+    "sheetly": 1.0,
+    "audiveris": null,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 165
+    }
+   },
+   {
+    "slug": "joplin-maple-leaf",
+    "gt_notes": 518,
+    "sheetly": 0.994,
+    "audiveris": 0.695,
+    "oemer": 0.069,
+    "sheetly_detail": {
+     "strict_precision": 0.994,
+     "strict_recall": 0.994,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.966,
+     "omr_notes": 518
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.879,
+     "strict_recall": 0.575,
+     "note_f1": 0.756,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.172,
+     "omr_notes": 339
+    },
+    "oemer_detail": {
+     "strict_precision": 0.069,
+     "strict_recall": 0.069,
+     "note_f1": 0.573,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 518
+    }
+   },
+   {
+    "slug": "schoenberg-op19-2",
+    "gt_notes": 102,
+    "sheetly": 0.971,
+    "audiveris": 0.419,
+    "oemer": 0.059,
+    "sheetly_detail": {
+     "strict_precision": 0.971,
+     "strict_recall": 0.971,
+     "note_f1": 0.971,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.778,
+     "omr_notes": 102
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.407,
+     "strict_recall": 0.431,
+     "note_f1": 0.533,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 108
+    },
+    "oemer_detail": {
+     "strict_precision": 0.059,
+     "strict_recall": 0.059,
+     "note_f1": 0.5,
+     "staff_acc": 0.333,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 102
+    }
+   },
+   {
+    "slug": "beethoven-grosse-fuge",
+    "gt_notes": 174,
+    "sheetly": 0.983,
+    "audiveris": 0.925,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 0.983,
+     "strict_recall": 0.983,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.957,
+     "omr_notes": 174
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.93,
+     "strict_recall": 0.92,
+     "note_f1": 0.942,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.739,
+     "omr_notes": 172
+    }
+   },
+   {
+    "slug": "mozart-k155-2",
+    "gt_notes": 258,
+    "sheetly": 1.0,
+    "audiveris": 0.781,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 258
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.95,
+     "strict_recall": 0.663,
+     "note_f1": 0.804,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.462,
+     "omr_notes": 180
+    }
+   },
+   {
+    "slug": "mozart-k458-1",
+    "gt_notes": 257,
+    "sheetly": 1.0,
+    "audiveris": 0.065,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 257
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.189,
+     "strict_recall": 0.039,
+     "note_f1": 0.181,
+     "staff_acc": 0.8,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 53
+    }
+   },
+   {
+    "slug": "beethoven-op18n1-1",
+    "gt_notes": 215,
+    "sheetly": 0.953,
+    "audiveris": null,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 0.953,
+     "strict_recall": 0.953,
+     "note_f1": 0.977,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.95,
+     "omr_notes": 215
+    }
+   },
+   {
+    "slug": "haydn-op74n1-1",
+    "gt_notes": 198,
+    "sheetly": 1.0,
+    "audiveris": null,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 198
+    }
+   },
+   {
+    "slug": "chopin-mazurka06-2",
+    "gt_notes": 359,
+    "sheetly": 0.944,
+    "audiveris": 0.872,
+    "oemer": 0.538,
+    "sheetly_detail": {
+     "strict_precision": 0.944,
+     "strict_recall": 0.944,
+     "note_f1": 0.964,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.722,
+     "omr_notes": 359
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.912,
+     "strict_recall": 0.836,
+     "note_f1": 0.901,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.083,
+     "omr_notes": 329
+    },
+    "oemer_detail": {
+     "strict_precision": 0.539,
+     "strict_recall": 0.538,
+     "note_f1": 0.748,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.306,
+     "omr_notes": 358
+    }
+   },
+   {
+    "slug": "schubert-lindenbaum",
+    "gt_notes": 342,
+    "sheetly": 1.0,
+    "audiveris": 0.514,
+    "oemer": 0.099,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.611,
+     "omr_notes": 342
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.917,
+     "strict_recall": 0.357,
+     "note_f1": 0.556,
+     "staff_acc": 0.951,
+     "spell_acc": 1.0,
+     "measure_exact": 0.056,
+     "omr_notes": 133
+    },
+    "oemer_detail": {
+     "strict_precision": 0.099,
+     "strict_recall": 0.099,
+     "note_f1": 0.699,
+     "staff_acc": 0.265,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 342
+    }
+   },
+   {
+    "slug": "schumann-dichterliebe-2",
+    "gt_notes": 254,
+    "sheetly": 0.962,
+    "audiveris": 0.164,
+    "oemer": 0.298,
+    "sheetly_detail": {
+     "strict_precision": 0.984,
+     "strict_recall": 0.941,
+     "note_f1": 0.978,
+     "staff_acc": 0.992,
+     "spell_acc": 1.0,
+     "measure_exact": 0.556,
+     "omr_notes": 243
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.852,
+     "strict_recall": 0.091,
+     "note_f1": 0.192,
+     "staff_acc": 0.435,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 27
+    },
+    "oemer_detail": {
+     "strict_precision": 0.305,
+     "strict_recall": 0.291,
+     "note_f1": 0.559,
+     "staff_acc": 0.257,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 243
+    }
+   },
+   {
+    "slug": "schumann-op41n1-3",
+    "gt_notes": 151,
+    "sheetly": 1.0,
+    "audiveris": 0.667,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 151
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.94,
+     "strict_recall": 0.517,
+     "note_f1": 0.667,
+     "staff_acc": 0.987,
+     "spell_acc": 1.0,
+     "measure_exact": 0.059,
+     "omr_notes": 83
+    }
+   },
+   {
+    "slug": "clara-polonaise-op1n1",
+    "gt_notes": 508,
+    "sheetly": 0.911,
+    "audiveris": 0.596,
+    "oemer": 0.063,
+    "sheetly_detail": {
+     "strict_precision": 0.915,
+     "strict_recall": 0.907,
+     "note_f1": 0.947,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.739,
+     "omr_notes": 504
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.669,
+     "strict_recall": 0.537,
+     "note_f1": 0.734,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.435,
+     "omr_notes": 408
+    },
+    "oemer_detail": {
+     "strict_precision": 0.063,
+     "strict_recall": 0.063,
+     "note_f1": 0.719,
+     "staff_acc": 0.844,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 505
+    }
+   },
+   {
+    "slug": "clara-op17-3",
+    "gt_notes": 276,
+    "sheetly": 0.92,
+    "audiveris": 0.661,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 0.923,
+     "strict_recall": 0.917,
+     "note_f1": 0.967,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.643,
+     "omr_notes": 274
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.796,
+     "strict_recall": 0.565,
+     "note_f1": 0.758,
+     "staff_acc": 0.994,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 196
+    }
+   },
+   {
+    "slug": "weber-concertino",
+    "gt_notes": 337,
+    "sheetly": 0.676,
+    "audiveris": 0.0,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 0.675,
+     "strict_recall": 0.677,
+     "note_f1": 0.862,
+     "staff_acc": 0.083,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 338
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.0,
+     "strict_recall": 0.0,
+     "note_f1": 0.0,
+     "staff_acc": null,
+     "spell_acc": null,
+     "measure_exact": 0.0,
+     "omr_notes": 0
+    }
+   },
+   {
+    "slug": "verdi-la-donna",
+    "gt_notes": 370,
+    "sheetly": 0.951,
+    "audiveris": 0.793,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 0.951,
+     "strict_recall": 0.951,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.943,
+     "omr_notes": 370
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.847,
+     "strict_recall": 0.746,
+     "note_f1": 0.899,
+     "staff_acc": 0.254,
+     "spell_acc": 1.0,
+     "measure_exact": 0.486,
+     "omr_notes": 326
+    }
+   },
+   {
+    "slug": "cpebach-h186",
+    "gt_notes": 300,
+    "sheetly": 0.837,
+    "audiveris": 0.6,
+    "oemer": 0.247,
+    "sheetly_detail": {
+     "strict_precision": 0.837,
+     "strict_recall": 0.837,
+     "note_f1": 0.98,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.583,
+     "omr_notes": 300
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.838,
+     "strict_recall": 0.467,
+     "note_f1": 0.681,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.25,
+     "omr_notes": 167
+    },
+    "oemer_detail": {
+     "strict_precision": 0.257,
+     "strict_recall": 0.237,
+     "note_f1": 0.566,
+     "staff_acc": 0.789,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 276
+    }
+   },
+   {
+    "slug": "beach-prayer",
+    "gt_notes": 263,
+    "sheetly": 0.9,
+    "audiveris": 0.883,
+    "oemer": 0.108,
+    "sheetly_detail": {
+     "strict_precision": 0.995,
+     "strict_recall": 0.821,
+     "note_f1": 0.9,
+     "staff_acc": 0.861,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 217
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.94,
+     "strict_recall": 0.833,
+     "note_f1": 0.927,
+     "staff_acc": 0.973,
+     "spell_acc": 1.0,
+     "measure_exact": 0.429,
+     "omr_notes": 233
+    },
+    "oemer_detail": {
+     "strict_precision": 0.12,
+     "strict_recall": 0.099,
+     "note_f1": 0.213,
+     "staff_acc": 0.038,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 217
+    }
+   },
+   {
+    "slug": "handel-lascia",
+    "gt_notes": 175,
+    "sheetly": 0.974,
+    "audiveris": 0.419,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 0.977,
+     "strict_recall": 0.971,
+     "note_f1": 0.991,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.938,
+     "omr_notes": 174
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.831,
+     "strict_recall": 0.28,
+     "note_f1": 0.479,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 59
+    }
+   },
+   {
+    "slug": "luca-gloria",
+    "gt_notes": 231,
+    "sheetly": 0.983,
+    "audiveris": 0.062,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 0.983,
+     "strict_recall": 0.983,
+     "note_f1": 0.983,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.912,
+     "omr_notes": 231
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.06,
+     "strict_recall": 0.065,
+     "note_f1": 0.458,
+     "staff_acc": 0.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 249
+    }
+   },
+   {
+    "slug": "aloha-oe",
+    "gt_notes": 115,
+    "sheetly": 1.0,
+    "audiveris": 1.0,
+    "oemer": 0.53,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 115
+    },
+    "audiveris_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 115
+    },
+    "oemer_detail": {
+     "strict_precision": 0.53,
+     "strict_recall": 0.53,
+     "note_f1": 0.748,
+     "staff_acc": 0.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 115
+    }
+   },
+   {
+    "slug": "foster-leadsheet",
+    "gt_notes": 95,
+    "sheetly": 1.0,
+    "audiveris": 0.273,
+    "oemer": 0.274,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 95
+    },
+    "audiveris_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 0.158,
+     "note_f1": 0.273,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.171,
+     "omr_notes": 15
+    },
+    "oemer_detail": {
+     "strict_precision": 0.274,
+     "strict_recall": 0.274,
+     "note_f1": 0.674,
+     "staff_acc": 0.654,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 95
+    }
+   },
+   {
+    "slug": "palestrina-agnus",
+    "gt_notes": 97,
+    "sheetly": 1.0,
+    "audiveris": 0.438,
+    "oemer": 0.0,
+    "sheetly_detail": {
+     "strict_precision": 1.0,
+     "strict_recall": 1.0,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 1.0,
+     "omr_notes": 97
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.653,
+     "strict_recall": 0.33,
+     "note_f1": 0.521,
+     "staff_acc": 0.938,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 49
+    },
+    "oemer_detail": {
+     "strict_precision": 0.0,
+     "strict_recall": 0.0,
+     "note_f1": 0.018,
+     "staff_acc": null,
+     "spell_acc": null,
+     "measure_exact": 0.0,
+     "omr_notes": 14
+    }
+   },
+   {
+    "slug": "ryans-jig",
+    "gt_notes": 119,
+    "sheetly": 0.874,
+    "audiveris": 0.363,
+    "oemer": 0.658,
+    "sheetly_detail": {
+     "strict_precision": 0.874,
+     "strict_recall": 0.874,
+     "note_f1": 0.992,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.833,
+     "omr_notes": 119
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.435,
+     "strict_recall": 0.311,
+     "note_f1": 0.549,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.056,
+     "omr_notes": 85
+    },
+    "oemer_detail": {
+     "strict_precision": 0.661,
+     "strict_recall": 0.655,
+     "note_f1": 0.928,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.444,
+     "omr_notes": 118
+    }
+   },
+   {
+    "slug": "ryans-hornpipe",
+    "gt_notes": 123,
+    "sheetly": 0.959,
+    "audiveris": 0.452,
+    "oemer": 0.0,
+    "sheetly_detail": {
+     "strict_precision": 0.959,
+     "strict_recall": 0.959,
+     "note_f1": 0.992,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.889,
+     "omr_notes": 123
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.51,
+     "strict_recall": 0.407,
+     "note_f1": 0.851,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.056,
+     "omr_notes": 98
+    },
+    "oemer_detail": {
+     "strict_precision": 0.0,
+     "strict_recall": 0.0,
+     "note_f1": 0.366,
+     "staff_acc": null,
+     "spell_acc": null,
+     "measure_exact": 0.0,
+     "omr_notes": 90
+    }
+   },
+   {
+    "slug": "oneills-tune",
+    "gt_notes": 133,
+    "sheetly": 0.895,
+    "audiveris": 0.441,
+    "oemer": 0.0,
+    "sheetly_detail": {
+     "strict_precision": 0.895,
+     "strict_recall": 0.895,
+     "note_f1": 0.97,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.846,
+     "omr_notes": 133
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.551,
+     "strict_recall": 0.368,
+     "note_f1": 0.694,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.038,
+     "omr_notes": 89
+    },
+    "oemer_detail": {
+     "strict_precision": 0.0,
+     "strict_recall": 0.0,
+     "note_f1": 0.496,
+     "staff_acc": null,
+     "spell_acc": null,
+     "measure_exact": 0.0,
+     "omr_notes": 133
+    }
+   },
+   {
+    "slug": "airds-air",
+    "gt_notes": 84,
+    "sheetly": 0.988,
+    "audiveris": 0.777,
+    "oemer": 0.06,
+    "sheetly_detail": {
+     "strict_precision": 0.988,
+     "strict_recall": 0.988,
+     "note_f1": 1.0,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.944,
+     "omr_notes": 84
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.836,
+     "strict_recall": 0.726,
+     "note_f1": 0.904,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.222,
+     "omr_notes": 73
+    },
+    "oemer_detail": {
+     "strict_precision": 0.06,
+     "strict_recall": 0.06,
+     "note_f1": 0.94,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 84
+    }
+   },
+   {
+    "slug": "essen-altdeu",
+    "gt_notes": 60,
+    "sheetly": 0.917,
+    "audiveris": 0.823,
+    "oemer": 0.033,
+    "sheetly_detail": {
+     "strict_precision": 0.917,
+     "strict_recall": 0.917,
+     "note_f1": 0.917,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.818,
+     "omr_notes": 60
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.797,
+     "strict_recall": 0.85,
+     "note_f1": 0.839,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.591,
+     "omr_notes": 64
+    },
+    "oemer_detail": {
+     "strict_precision": 0.033,
+     "strict_recall": 0.033,
+     "note_f1": 0.867,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 60
+    }
+   },
+   {
+    "slug": "essen-ballad",
+    "gt_notes": 36,
+    "sheetly": 0.944,
+    "audiveris": 0.698,
+    "oemer": null,
+    "sheetly_detail": {
+     "strict_precision": 0.944,
+     "strict_recall": 0.944,
+     "note_f1": 0.944,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.889,
+     "omr_notes": 36
+    },
+    "audiveris_detail": {
+     "strict_precision": 0.815,
+     "strict_recall": 0.611,
+     "note_f1": 0.794,
+     "staff_acc": 1.0,
+     "spell_acc": 1.0,
+     "measure_exact": 0.0,
+     "omr_notes": 27
+    }
+   }
+  ],
+  "olimpic60": [
+   {
+    "sample": "4919798/p1-s1",
+    "gt_notes": 85,
+    "sheetly": 1.0,
+    "audiveris": 0.378
+   },
+   {
+    "sample": "4978492/p1-s1",
+    "gt_notes": 54,
+    "sheetly": 1.0,
+    "audiveris": 0.593
+   },
+   {
+    "sample": "4982465/p1-s1",
+    "gt_notes": 122,
+    "sheetly": 0.465,
+    "audiveris": 0.594
+   },
+   {
+    "sample": "4982505/p1-s1",
+    "gt_notes": 64,
+    "sheetly": 0.984,
+    "audiveris": 0.6
+   },
+   {
+    "sample": "5000459/p1-s1",
+    "gt_notes": 67,
+    "sheetly": 1.0,
+    "audiveris": 0.985
+   },
+   {
+    "sample": "5000464/p1-s1",
+    "gt_notes": 40,
+    "sheetly": 0.975,
+    "audiveris": 0.95
+   },
+   {
+    "sample": "5000467/p1-s1",
+    "gt_notes": 96,
+    "sheetly": 1.0,
+    "audiveris": 0.634
+   },
+   {
+    "sample": "5026306/p1-s1",
+    "gt_notes": 53,
+    "sheetly": 0.78,
+    "audiveris": 0.527
+   },
+   {
+    "sample": "5026309/p1-s1",
+    "gt_notes": 41,
+    "sheetly": 1.0,
+    "audiveris": 0.902
+   },
+   {
+    "sample": "5026316/p1-s1",
+    "gt_notes": 45,
+    "sheetly": 1.0,
+    "audiveris": 0.874
+   },
+   {
+    "sample": "5062156/p1-s1",
+    "gt_notes": 48,
+    "sheetly": 0.989,
+    "audiveris": 0.826
+   },
+   {
+    "sample": "5062158/p1-s1",
+    "gt_notes": 58,
+    "sheetly": 0.991,
+    "audiveris": 0.879
+   },
+   {
+    "sample": "5062159/p1-s1",
+    "gt_notes": 58,
+    "sheetly": 1.0,
+    "audiveris": 0.92
+   },
+   {
+    "sample": "5069022/p1-s1",
+    "gt_notes": 39,
+    "sheetly": 1.0,
+    "audiveris": 1.0
+   },
+   {
+    "sample": "5069028/p1-s1",
+    "gt_notes": 31,
+    "sheetly": 1.0,
+    "audiveris": 0.689
+   },
+   {
+    "sample": "5071644/p1-s1",
+    "gt_notes": 38,
+    "sheetly": 1.0,
+    "audiveris": 0.213
+   },
+   {
+    "sample": "5098713/p1-s1",
+    "gt_notes": 36,
+    "sheetly": 0.203,
+    "audiveris": 0.308
+   },
+   {
+    "sample": "5654342/p1-s1",
+    "gt_notes": 22,
+    "sheetly": 0.977,
+    "audiveris": 0.318
+   },
+   {
+    "sample": "5656522/p1-s1",
+    "gt_notes": 56,
+    "sheetly": 0.982,
+    "audiveris": null
+   },
+   {
+    "sample": "5659823/p1-s1",
+    "gt_notes": 43,
+    "sheetly": 1.0,
+    "audiveris": 0.465
+   },
+   {
+    "sample": "5667944/p1-s1",
+    "gt_notes": 33,
+    "sheetly": 1.0,
+    "audiveris": 0.473
+   },
+   {
+    "sample": "5700433/p1-s1",
+    "gt_notes": 54,
+    "sheetly": 0.991,
+    "audiveris": 0.698
+   },
+   {
+    "sample": "5701612/p1-s1",
+    "gt_notes": 44,
+    "sheetly": 1.0,
+    "audiveris": 0.909
+   },
+   {
+    "sample": "5820797/p1-s1",
+    "gt_notes": 82,
+    "sheetly": 0.994,
+    "audiveris": 0.755
+   },
+   {
+    "sample": "5834392/p1-s1",
+    "gt_notes": 57,
+    "sheetly": 0.982,
+    "audiveris": null
+   },
+   {
+    "sample": "5837811/p1-s1",
+    "gt_notes": 102,
+    "sheetly": 0.571,
+    "audiveris": null
+   },
+   {
+    "sample": "5840228/p1-s1",
+    "gt_notes": 88,
+    "sheetly": 0.9,
+    "audiveris": null
+   },
+   {
+    "sample": "6112984/p1-s1",
+    "gt_notes": 80,
+    "sheetly": 0.73,
+    "audiveris": 0.417
+   },
+   {
+    "sample": "6114679/p1-s1",
+    "gt_notes": 71,
+    "sheetly": 1.0,
+    "audiveris": 0.993
+   },
+   {
+    "sample": "6115317/p1-s1",
+    "gt_notes": 63,
+    "sheetly": 0.778,
+    "audiveris": 0.631
+   },
+   {
+    "sample": "6209594/p1-s1",
+    "gt_notes": 46,
+    "sheetly": 1.0,
+    "audiveris": 0.5
+   },
+   {
+    "sample": "6209602/p1-s1",
+    "gt_notes": 30,
+    "sheetly": 0.967,
+    "audiveris": 0.78
+   },
+   {
+    "sample": "6209605/p1-s1",
+    "gt_notes": 26,
+    "sheetly": 1.0,
+    "audiveris": 0.96
+   },
+   {
+    "sample": "6209607/p1-s1",
+    "gt_notes": 44,
+    "sheetly": 0.932,
+    "audiveris": 0.409
+   },
+   {
+    "sample": "6209608/p1-s1",
+    "gt_notes": 47,
+    "sheetly": 0.945,
+    "audiveris": 0.907
+   },
+   {
+    "sample": "6232117/p1-s1",
+    "gt_notes": 65,
+    "sheetly": 1.0,
+    "audiveris": 0.185
+   },
+   {
+    "sample": "6243836/p1-s1",
+    "gt_notes": 16,
+    "sheetly": 1.0,
+    "audiveris": 0.867
+   },
+   {
+    "sample": "6243838/p1-s1",
+    "gt_notes": 36,
+    "sheetly": 0.714,
+    "audiveris": 0.896
+   },
+   {
+    "sample": "6243839/p1-s1",
+    "gt_notes": 60,
+    "sheetly": 0.992,
+    "audiveris": 0.797
+   },
+   {
+    "sample": "6302395/p1-s1",
+    "gt_notes": 49,
+    "sheetly": 0.089,
+    "audiveris": null
+   },
+   {
+    "sample": "6320420/p1-s1",
+    "gt_notes": 20,
+    "sheetly": 1.0,
+    "audiveris": null
+   },
+   {
+    "sample": "6351349/p1-s1",
+    "gt_notes": 60,
+    "sheetly": 0.992,
+    "audiveris": 0.949
+   },
+   {
+    "sample": "6377942/p1-s1",
+    "gt_notes": 44,
+    "sheetly": 1.0,
+    "audiveris": 0.628
+   },
+   {
+    "sample": "6378337/p1-s1",
+    "gt_notes": 24,
+    "sheetly": 1.0,
+    "audiveris": 0.957
+   },
+   {
+    "sample": "6378373/p1-s1",
+    "gt_notes": 25,
+    "sheetly": 1.0,
+    "audiveris": 0.958
+   },
+   {
+    "sample": "6379527/p1-s1",
+    "gt_notes": 36,
+    "sheetly": 1.0,
+    "audiveris": 0.0
+   },
+   {
+    "sample": "6379750/p1-s1",
+    "gt_notes": 18,
+    "sheetly": 1.0,
+    "audiveris": 0.839
+   },
+   {
+    "sample": "6447286/p1-s1",
+    "gt_notes": 69,
+    "sheetly": 0.985,
+    "audiveris": null
+   },
+   {
+    "sample": "6447342/p1-s1",
+    "gt_notes": 54,
+    "sheetly": 0.889,
+    "audiveris": 0.654
+   },
+   {
+    "sample": "6447372/p1-s1",
+    "gt_notes": 31,
+    "sheetly": 0.59,
+    "audiveris": 0.71
+   },
+   {
+    "sample": "6481218/p1-s1",
+    "gt_notes": 36,
+    "sheetly": 0.944,
+    "audiveris": 0.254
+   },
+   {
+    "sample": "6481941/p1-s1",
+    "gt_notes": 32,
+    "sheetly": 0.344,
+    "audiveris": 0.733
+   },
+   {
+    "sample": "6482032/p1-s1",
+    "gt_notes": 48,
+    "sheetly": 1.0,
+    "audiveris": 0.949
+   },
+   {
+    "sample": "6548435/p1-s1",
+    "gt_notes": 81,
+    "sheetly": 0.815,
+    "audiveris": null
+   },
+   {
+    "sample": "6565727/p1-s1",
+    "gt_notes": 70,
+    "sheetly": 0.971,
+    "audiveris": null
+   },
+   {
+    "sample": "6567603/p1-s1",
+    "gt_notes": 41,
+    "sheetly": 1.0,
+    "audiveris": null
+   },
+   {
+    "sample": "6568021/p1-s1",
+    "gt_notes": 36,
+    "sheetly": 1.0,
+    "audiveris": 0.8
+   },
+   {
+    "sample": "6568070/p1-s1",
+    "gt_notes": 56,
+    "sheetly": 0.946,
+    "audiveris": 0.468
+   },
+   {
+    "sample": "6569855/p1-s1",
+    "gt_notes": 65,
+    "sheetly": 0.985,
+    "audiveris": 0.869
+   },
+   {
+    "sample": "6569865/p1-s1",
+    "gt_notes": 60,
+    "sheetly": 0.783,
+    "audiveris": 0.983
+   }
+  ],
+  "olimpic60_note": "audiveris = null means Audiveris produced no parseable transcription for that system; it is counted as zero in the mean, not dropped."
+ },
+ "scoring": "page one of each piece \u2014 the pages every engine received. The photographed suite was staged to the competitor runner as page one per piece, so scoring later pages would charge Audiveris and oemer for ground truth they were never shown. score.py --all-pages reproduces the earlier multi-page figures.",
+ "metric_scope": "scored: pitch, onset and duration of pitched notes. NOT scored: rests, staff/hand assignment, enharmonic spelling, clefs, key and time signatures, repeats, slurs, articulations, dynamics, lyrics.",
+ "headline": {
+  "clean31": {
+   "sheetly": 0.9644,
+   "audiveris": 0.8843,
+   "oemer": 0.3845
+  },
+  "photo31": {
+   "sheetly": 0.9528,
+   "audiveris": 0.5043,
+   "oemer": 0.0981
+  },
+  "olimpic60": {
+   "sheetly_mean": 0.9029,
+   "sheetly_median": 0.9915,
+   "sheetly_usable": "60/60",
+   "audiveris_mean": 0.5764,
+   "audiveris_median": 0.644,
+   "audiveris_usable": "50/60"
+  }
+ },
+ "olimpic60_medians": {
+  "sheetly": 0.9915,
+  "audiveris_over_60_nulls_zero": 0.644,
+  "audiveris_over_50_transcribed": 0.744
+ },
+ "detail_note": "<engine>_detail carries the scorer's secondary measures for that engine on that piece: staff_acc (hand/staff assignment over strict-matched notes), spell_acc (enharmonic spelling), measure_exact (fraction of bars matching exactly), plus pitch-only note_f1 and the strict precision/recall the headline F1 combines."
+}

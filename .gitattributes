@@ -1,0 +1,2 @@
+*.musicxml linguist-generated=true -diff
+*.json linguist-generated=true
