@@ -1,0 +1,1245 @@
+{
+ "clean31": {
+  "oemer": {
+   "bach-bwv66.6": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "beethoven-grosse-fuge": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "schoenberg-op19-2": {
+    "status": "ok",
+    "OMR-ED": 385,
+    "pred_symbols": 585,
+    "gt_symbols": 415,
+    "OMR-NED": 0.385
+   },
+   "mozart-k155-2": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "repeats-melody": {
+    "status": "ok",
+    "OMR-ED": 218,
+    "pred_symbols": 307,
+    "gt_symbols": 289,
+    "OMR-NED": 0.36577181208053694
+   },
+   "mozart-k458-1": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "beethoven-op18n1-1": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "haydn-op74n1-1": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "schumann-op41n1-3": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "fiddle-strathspey": {
+    "status": "ok",
+    "OMR-ED": 697,
+    "pred_symbols": 796,
+    "gt_symbols": 739,
+    "OMR-NED": 0.45407166123778503
+   },
+   "schumann-dichterliebe-2": {
+    "status": "ok",
+    "OMR-ED": 1865,
+    "pred_symbols": 1398,
+    "gt_symbols": 902,
+    "OMR-NED": 0.8108695652173913
+   },
+   "schubert-lindenbaum": {
+    "status": "ok",
+    "OMR-ED": 2314,
+    "pred_symbols": 1629,
+    "gt_symbols": 1189,
+    "OMR-NED": 0.8211497515968772
+   },
+   "clara-op17-3": {
+    "status": "ok",
+    "OMR-ED": 1998,
+    "pred_symbols": 1154,
+    "gt_symbols": 991,
+    "OMR-NED": 0.9314685314685315
+   },
+   "verdi-la-donna": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "weber-concertino": {
+    "status": "ok",
+    "OMR-ED": 1785,
+    "pred_symbols": 1213,
+    "gt_symbols": 1047,
+    "OMR-NED": 0.7898230088495575
+   },
+   "beach-prayer": {
+    "status": "ok",
+    "OMR-ED": 2059,
+    "pred_symbols": 1442,
+    "gt_symbols": 666,
+    "OMR-NED": 0.9767552182163188
+   },
+   "cpebach-h186": {
+    "status": "ok",
+    "OMR-ED": 2049,
+    "pred_symbols": 1521,
+    "gt_symbols": 1403,
+    "OMR-NED": 0.7007523939808481
+   },
+   "aloha-oe": {
+    "status": "ok",
+    "OMR-ED": 1136,
+    "pred_symbols": 743,
+    "gt_symbols": 446,
+    "OMR-NED": 0.9554247266610597
+   },
+   "handel-lascia": {
+    "status": "ok",
+    "OMR-ED": 1762,
+    "pred_symbols": 1430,
+    "gt_symbols": 578,
+    "OMR-NED": 0.8774900398406374
+   },
+   "palestrina-agnus": {
+    "status": "ok",
+    "OMR-ED": 446,
+    "pred_symbols": 276,
+    "gt_symbols": 222,
+    "OMR-NED": 0.8955823293172691
+   },
+   "clara-polonaise-op1n1": {
+    "status": "ok",
+    "OMR-ED": 2394,
+    "pred_symbols": 2068,
+    "gt_symbols": 1816,
+    "OMR-NED": 0.6163748712667353
+   },
+   "ryans-jig": {
+    "status": "ok",
+    "OMR-ED": 638,
+    "pred_symbols": 610,
+    "gt_symbols": 561,
+    "OMR-NED": 0.5448334756618275
+   },
+   "ryans-hornpipe": {
+    "status": "ok",
+    "OMR-ED": 470,
+    "pred_symbols": 531,
+    "gt_symbols": 446,
+    "OMR-NED": 0.481064483111566
+   },
+   "airds-air": {
+    "status": "ok",
+    "OMR-ED": 99,
+    "pred_symbols": 219,
+    "gt_symbols": 211,
+    "OMR-NED": 0.2302325581395349
+   },
+   "essen-altdeu": {
+    "status": "ok",
+    "OMR-ED": 95,
+    "pred_symbols": 153,
+    "gt_symbols": 126,
+    "OMR-NED": 0.34050179211469533
+   },
+   "foster-leadsheet": {
+    "status": "ok",
+    "OMR-ED": 1143,
+    "pred_symbols": 1281,
+    "gt_symbols": 206,
+    "OMR-NED": 0.7686617350369872
+   },
+   "essen-ballad": {
+    "status": "ok",
+    "OMR-ED": 42,
+    "pred_symbols": 92,
+    "gt_symbols": 86,
+    "OMR-NED": 0.23595505617977527
+   },
+   "oneills-tune": {
+    "status": "ok",
+    "OMR-ED": 765,
+    "pred_symbols": 566,
+    "gt_symbols": 473,
+    "OMR-NED": 0.7362848893166506
+   },
+   "joplin-maple-leaf": {
+    "status": "ok",
+    "OMR-ED": 1452,
+    "pred_symbols": 1999,
+    "gt_symbols": 1865,
+    "OMR-NED": 0.37577639751552794
+   },
+   "chopin-mazurka06-2": {
+    "status": "ok",
+    "OMR-ED": 1424,
+    "pred_symbols": 1138,
+    "gt_symbols": 925,
+    "OMR-NED": 0.6902569074163839
+   },
+   "luca-gloria": {
+    "status": "ok",
+    "OMR-ED": 1378,
+    "pred_symbols": 1170,
+    "gt_symbols": 641,
+    "OMR-NED": 0.7609055770292656
+   }
+  },
+  "audiveris": {
+   "repeats-melody": {
+    "status": "ok",
+    "OMR-ED": 14,
+    "pred_symbols": 307,
+    "gt_symbols": 295,
+    "OMR-NED": 0.023255813953488372
+   },
+   "bach-bwv66.6": {
+    "status": "ok",
+    "OMR-ED": 9,
+    "pred_symbols": 434,
+    "gt_symbols": 431,
+    "OMR-NED": 0.010404624277456647
+   },
+   "fiddle-strathspey": {
+    "status": "ok",
+    "OMR-ED": 247,
+    "pred_symbols": 796,
+    "gt_symbols": 769,
+    "OMR-NED": 0.15782747603833866
+   },
+   "joplin-maple-leaf": {
+    "status": "ok",
+    "OMR-ED": 391,
+    "pred_symbols": 1999,
+    "gt_symbols": 1968,
+    "OMR-NED": 0.09856314595412151
+   },
+   "schoenberg-op19-2": {
+    "status": "ok",
+    "OMR-ED": 291,
+    "pred_symbols": 585,
+    "gt_symbols": 489,
+    "OMR-NED": 0.2709497206703911
+   },
+   "beethoven-grosse-fuge": {
+    "status": "ok",
+    "OMR-ED": 208,
+    "pred_symbols": 922,
+    "gt_symbols": 846,
+    "OMR-NED": 0.11764705882352941
+   },
+   "mozart-k155-2": {
+    "status": "ok",
+    "OMR-ED": 202,
+    "pred_symbols": 1073,
+    "gt_symbols": 1025,
+    "OMR-NED": 0.09628217349857007
+   },
+   "mozart-k458-1": {
+    "status": "ok",
+    "OMR-ED": 55,
+    "pred_symbols": 1016,
+    "gt_symbols": 972,
+    "OMR-NED": 0.02766599597585513
+   },
+   "haydn-op74n1-1": {
+    "status": "ok",
+    "OMR-ED": 163,
+    "pred_symbols": 746,
+    "gt_symbols": 674,
+    "OMR-NED": 0.1147887323943662
+   },
+   "beethoven-op18n1-1": {
+    "status": "ok",
+    "OMR-ED": 192,
+    "pred_symbols": 952,
+    "gt_symbols": 898,
+    "OMR-NED": 0.10378378378378378
+   },
+   "chopin-mazurka06-2": {
+    "status": "ok",
+    "OMR-ED": 82,
+    "pred_symbols": 1138,
+    "gt_symbols": 1112,
+    "OMR-NED": 0.036444444444444446
+   },
+   "schubert-lindenbaum": {
+    "status": "ok",
+    "OMR-ED": 472,
+    "pred_symbols": 1629,
+    "gt_symbols": 1390,
+    "OMR-NED": 0.15634315998675058
+   },
+   "schumann-dichterliebe-2": {
+    "status": "ok",
+    "OMR-ED": 810,
+    "pred_symbols": 1398,
+    "gt_symbols": 898,
+    "OMR-NED": 0.352787456445993
+   },
+   "schumann-op41n1-3": {
+    "status": "ok",
+    "OMR-ED": 94,
+    "pred_symbols": 477,
+    "gt_symbols": 430,
+    "OMR-NED": 0.10363836824696802
+   },
+   "clara-polonaise-op1n1": {
+    "status": "ok",
+    "OMR-ED": 804,
+    "pred_symbols": 2068,
+    "gt_symbols": 2024,
+    "OMR-NED": 0.19648093841642228
+   },
+   "weber-concertino": {
+    "status": "ok",
+    "OMR-ED": 348,
+    "pred_symbols": 1213,
+    "gt_symbols": 1140,
+    "OMR-NED": 0.1478963025924352
+   },
+   "clara-op17-3": {
+    "status": "ok",
+    "OMR-ED": 1830,
+    "pred_symbols": 1154,
+    "gt_symbols": 1125,
+    "OMR-NED": 0.8029837648091268
+   },
+   "cpebach-h186": {
+    "status": "ok",
+    "OMR-ED": 490,
+    "pred_symbols": 1521,
+    "gt_symbols": 1414,
+    "OMR-NED": 0.16695059625212946
+   },
+   "beach-prayer": {
+    "status": "ok",
+    "OMR-ED": 779,
+    "pred_symbols": 1442,
+    "gt_symbols": 820,
+    "OMR-NED": 0.34438549955791337
+   },
+   "handel-lascia": {
+    "status": "ok",
+    "OMR-ED": 876,
+    "pred_symbols": 1430,
+    "gt_symbols": 644,
+    "OMR-NED": 0.4223722275795564
+   },
+   "luca-gloria": {
+    "status": "ok",
+    "OMR-ED": 584,
+    "pred_symbols": 1170,
+    "gt_symbols": 724,
+    "OMR-NED": 0.30834213305174235
+   },
+   "aloha-oe": {
+    "status": "ok",
+    "OMR-ED": 228,
+    "pred_symbols": 743,
+    "gt_symbols": 548,
+    "OMR-NED": 0.17660728117738186
+   },
+   "palestrina-agnus": {
+    "status": "ok",
+    "OMR-ED": 94,
+    "pred_symbols": 276,
+    "gt_symbols": 254,
+    "OMR-NED": 0.17735849056603772
+   },
+   "foster-leadsheet": {
+    "status": "ok",
+    "OMR-ED": 1246,
+    "pred_symbols": 1281,
+    "gt_symbols": 47,
+    "OMR-NED": 0.9382530120481928
+   },
+   "verdi-la-donna": {
+    "status": "ok",
+    "OMR-ED": 3356,
+    "pred_symbols": 2185,
+    "gt_symbols": 1752,
+    "OMR-NED": 0.8524257048514097
+   },
+   "ryans-jig": {
+    "status": "ok",
+    "OMR-ED": 74,
+    "pred_symbols": 610,
+    "gt_symbols": 548,
+    "OMR-NED": 0.06390328151986183
+   },
+   "ryans-hornpipe": {
+    "status": "ok",
+    "OMR-ED": 10,
+    "pred_symbols": 531,
+    "gt_symbols": 529,
+    "OMR-NED": 0.009433962264150943
+   },
+   "oneills-tune": {
+    "status": "ok",
+    "OMR-ED": 196,
+    "pred_symbols": 566,
+    "gt_symbols": 406,
+    "OMR-NED": 0.20164609053497942
+   },
+   "airds-air": {
+    "status": "ok",
+    "OMR-ED": 81,
+    "pred_symbols": 219,
+    "gt_symbols": 218,
+    "OMR-NED": 0.1853546910755149
+   },
+   "essen-altdeu": {
+    "status": "ok",
+    "OMR-ED": 12,
+    "pred_symbols": 153,
+    "gt_symbols": 157,
+    "OMR-NED": 0.03870967741935484
+   },
+   "essen-ballad": {
+    "status": "ok",
+    "OMR-ED": 1,
+    "pred_symbols": 92,
+    "gt_symbols": 93,
+    "OMR-NED": 0.005405405405405406
+   }
+  },
+  "sheetly": {
+   "bach-bwv66.6": {
+    "status": "ok",
+    "OMR-ED": 95,
+    "pred_symbols": 434,
+    "gt_symbols": 423,
+    "OMR-NED": 0.11085180863477247
+   },
+   "schoenberg-op19-2": {
+    "status": "ok",
+    "OMR-ED": 208,
+    "pred_symbols": 585,
+    "gt_symbols": 446,
+    "OMR-NED": 0.2017458777885548
+   },
+   "repeats-melody": {
+    "status": "ok",
+    "OMR-ED": 85,
+    "pred_symbols": 307,
+    "gt_symbols": 298,
+    "OMR-NED": 0.14049586776859505
+   },
+   "beethoven-op18n1-1": {
+    "status": "ok",
+    "OMR-ED": 359,
+    "pred_symbols": 952,
+    "gt_symbols": 797,
+    "OMR-NED": 0.20526014865637507
+   },
+   "mozart-k458-1": {
+    "status": "ok",
+    "OMR-ED": 361,
+    "pred_symbols": 1016,
+    "gt_symbols": 897,
+    "OMR-NED": 0.18870883429168844
+   },
+   "mozart-k155-2": {
+    "status": "ok",
+    "OMR-ED": 334,
+    "pred_symbols": 1073,
+    "gt_symbols": 942,
+    "OMR-NED": 0.16575682382133994
+   },
+   "haydn-op74n1-1": {
+    "status": "ok",
+    "OMR-ED": 232,
+    "pred_symbols": 746,
+    "gt_symbols": 647,
+    "OMR-NED": 0.1665470208183776
+   },
+   "beethoven-grosse-fuge": {
+    "status": "ok",
+    "OMR-ED": 239,
+    "pred_symbols": 922,
+    "gt_symbols": 751,
+    "OMR-NED": 0.14285714285714285
+   },
+   "chopin-mazurka06-2": {
+    "status": "ok",
+    "OMR-ED": 331,
+    "pred_symbols": 1138,
+    "gt_symbols": 1030,
+    "OMR-NED": 0.15267527675276754
+   },
+   "schubert-lindenbaum": {
+    "status": "ok",
+    "OMR-ED": 1084,
+    "pred_symbols": 1629,
+    "gt_symbols": 1285,
+    "OMR-NED": 0.37199725463280714
+   },
+   "schumann-op41n1-3": {
+    "status": "ok",
+    "OMR-ED": 191,
+    "pred_symbols": 477,
+    "gt_symbols": 391,
+    "OMR-NED": 0.22004608294930875
+   },
+   "schumann-dichterliebe-2": {
+    "status": "ok",
+    "OMR-ED": 713,
+    "pred_symbols": 1398,
+    "gt_symbols": 899,
+    "OMR-NED": 0.3104048759251197
+   },
+   "fiddle-strathspey": {
+    "status": "ok",
+    "OMR-ED": 314,
+    "pred_symbols": 796,
+    "gt_symbols": 745,
+    "OMR-NED": 0.20376378974691758
+   },
+   "clara-op17-3": {
+    "status": "ok",
+    "OMR-ED": 466,
+    "pred_symbols": 1154,
+    "gt_symbols": 1048,
+    "OMR-NED": 0.21162579473206175
+   },
+   "weber-concertino": {
+    "status": "ok",
+    "OMR-ED": 426,
+    "pred_symbols": 1213,
+    "gt_symbols": 1067,
+    "OMR-NED": 0.1868421052631579
+   },
+   "cpebach-h186": {
+    "status": "ok",
+    "OMR-ED": 1057,
+    "pred_symbols": 1521,
+    "gt_symbols": 1155,
+    "OMR-NED": 0.39499252615844543
+   },
+   "clara-polonaise-op1n1": {
+    "status": "ok",
+    "OMR-ED": 907,
+    "pred_symbols": 2068,
+    "gt_symbols": 1813,
+    "OMR-NED": 0.2337026539551662
+   },
+   "beach-prayer": {
+    "status": "ok",
+    "OMR-ED": 911,
+    "pred_symbols": 1442,
+    "gt_symbols": 668,
+    "OMR-NED": 0.4317535545023697
+   },
+   "joplin-maple-leaf": {
+    "status": "ok",
+    "OMR-ED": 694,
+    "pred_symbols": 1999,
+    "gt_symbols": 1725,
+    "OMR-NED": 0.18635875402792695
+   },
+   "handel-lascia": {
+    "status": "ok",
+    "OMR-ED": 989,
+    "pred_symbols": 1430,
+    "gt_symbols": 592,
+    "OMR-NED": 0.48911968348170126
+   },
+   "luca-gloria": {
+    "status": "ok",
+    "OMR-ED": 580,
+    "pred_symbols": 1170,
+    "gt_symbols": 674,
+    "OMR-NED": 0.31453362255965295
+   },
+   "aloha-oe": {
+    "status": "ok",
+    "OMR-ED": 331,
+    "pred_symbols": 743,
+    "gt_symbols": 532,
+    "OMR-NED": 0.2596078431372549
+   },
+   "palestrina-agnus": {
+    "status": "ok",
+    "OMR-ED": 45,
+    "pred_symbols": 276,
+    "gt_symbols": 271,
+    "OMR-NED": 0.08226691042047532
+   },
+   "ryans-hornpipe": {
+    "status": "ok",
+    "OMR-ED": 185,
+    "pred_symbols": 531,
+    "gt_symbols": 473,
+    "OMR-NED": 0.18426294820717132
+   },
+   "ryans-jig": {
+    "status": "ok",
+    "OMR-ED": 323,
+    "pred_symbols": 610,
+    "gt_symbols": 462,
+    "OMR-NED": 0.30130597014925375
+   },
+   "airds-air": {
+    "status": "ok",
+    "OMR-ED": 47,
+    "pred_symbols": 219,
+    "gt_symbols": 219,
+    "OMR-NED": 0.10730593607305935
+   },
+   "essen-altdeu": {
+    "status": "ok",
+    "OMR-ED": 11,
+    "pred_symbols": 153,
+    "gt_symbols": 142,
+    "OMR-NED": 0.03728813559322034
+   },
+   "essen-ballad": {
+    "status": "ok",
+    "OMR-ED": 8,
+    "pred_symbols": 92,
+    "gt_symbols": 84,
+    "OMR-NED": 0.045454545454545456
+   },
+   "foster-leadsheet": {
+    "status": "ok",
+    "OMR-ED": 1077,
+    "pred_symbols": 1281,
+    "gt_symbols": 226,
+    "OMR-NED": 0.7146648971466489
+   },
+   "verdi-la-donna": {
+    "status": "ok",
+    "OMR-ED": 1081,
+    "pred_symbols": 2185,
+    "gt_symbols": 1391,
+    "OMR-NED": 0.3022930648769575
+   },
+   "oneills-tune": {
+    "status": "ok",
+    "OMR-ED": 260,
+    "pred_symbols": 566,
+    "gt_symbols": 473,
+    "OMR-NED": 0.2502406159769009
+   }
+  }
+ },
+ "photo31": {
+  "oemer": {
+   "repeats-melody": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "bach-bwv66.6": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "fiddle-strathspey": {
+    "status": "ok",
+    "OMR-ED": 1569,
+    "pred_symbols": 796,
+    "gt_symbols": 780,
+    "OMR-NED": 0.9955583756345178
+   },
+   "schoenberg-op19-2": {
+    "status": "ok",
+    "OMR-ED": 972,
+    "pred_symbols": 585,
+    "gt_symbols": 438,
+    "OMR-NED": 0.9501466275659824
+   },
+   "beethoven-grosse-fuge": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "mozart-k155-2": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "joplin-maple-leaf": {
+    "status": "ok",
+    "OMR-ED": 3692,
+    "pred_symbols": 1999,
+    "gt_symbols": 1916,
+    "OMR-NED": 0.9430395913154533
+   },
+   "mozart-k458-1": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "beethoven-op18n1-1": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "haydn-op74n1-1": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "schubert-lindenbaum": {
+    "status": "ok",
+    "OMR-ED": 2774,
+    "pred_symbols": 1629,
+    "gt_symbols": 1253,
+    "OMR-NED": 0.9625260235947258
+   },
+   "schumann-op41n1-3": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "clara-op17-3": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "clara-polonaise-op1n1": {
+    "status": "ok",
+    "OMR-ED": 3811,
+    "pred_symbols": 2068,
+    "gt_symbols": 1929,
+    "OMR-NED": 0.9534650988241181
+   },
+   "weber-concertino": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "verdi-la-donna": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "schumann-dichterliebe-2": {
+    "status": "ok",
+    "OMR-ED": 2030,
+    "pred_symbols": 1398,
+    "gt_symbols": 907,
+    "OMR-NED": 0.8806941431670282
+   },
+   "beach-prayer": {
+    "status": "ok",
+    "OMR-ED": 2034,
+    "pred_symbols": 1442,
+    "gt_symbols": 641,
+    "OMR-NED": 0.9764762361977917
+   },
+   "handel-lascia": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "cpebach-h186": {
+    "status": "ok",
+    "OMR-ED": 2334,
+    "pred_symbols": 1521,
+    "gt_symbols": 1267,
+    "OMR-NED": 0.8371592539454806
+   },
+   "luca-gloria": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "aloha-oe": {
+    "status": "ok",
+    "OMR-ED": 1101,
+    "pred_symbols": 743,
+    "gt_symbols": 415,
+    "OMR-NED": 0.9507772020725389
+   },
+   "palestrina-agnus": {
+    "status": "ok",
+    "OMR-ED": 307,
+    "pred_symbols": 276,
+    "gt_symbols": 37,
+    "OMR-NED": 0.9808306709265175
+   },
+   "ryans-hornpipe": {
+    "status": "ok",
+    "OMR-ED": 852,
+    "pred_symbols": 531,
+    "gt_symbols": 338,
+    "OMR-NED": 0.9804372842347526
+   },
+   "oneills-tune": {
+    "status": "ok",
+    "OMR-ED": 1046,
+    "pred_symbols": 566,
+    "gt_symbols": 486,
+    "OMR-NED": 0.9942965779467681
+   },
+   "airds-air": {
+    "status": "ok",
+    "OMR-ED": 415,
+    "pred_symbols": 219,
+    "gt_symbols": 210,
+    "OMR-NED": 0.9673659673659674
+   },
+   "essen-ballad": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "essen-altdeu": {
+    "status": "ok",
+    "OMR-ED": 277,
+    "pred_symbols": 153,
+    "gt_symbols": 132,
+    "OMR-NED": 0.9719298245614035
+   },
+   "ryans-jig": {
+    "status": "ok",
+    "OMR-ED": 556,
+    "pred_symbols": 610,
+    "gt_symbols": 551,
+    "OMR-NED": 0.4788975021533161
+   },
+   "foster-leadsheet": {
+    "status": "ok",
+    "OMR-ED": 1437,
+    "pred_symbols": 1281,
+    "gt_symbols": 256,
+    "OMR-NED": 0.9349381912817176
+   },
+   "chopin-mazurka06-2": {
+    "status": "ok",
+    "OMR-ED": 1070,
+    "pred_symbols": 1138,
+    "gt_symbols": 944,
+    "OMR-NED": 0.5139289145052833
+   }
+  },
+  "audiveris": {
+   "repeats-melody": {
+    "status": "ok",
+    "OMR-ED": 15,
+    "pred_symbols": 307,
+    "gt_symbols": 296,
+    "OMR-NED": 0.024875621890547265
+   },
+   "fiddle-strathspey": {
+    "status": "ok",
+    "OMR-ED": 671,
+    "pred_symbols": 796,
+    "gt_symbols": 125,
+    "OMR-NED": 0.7285559174809989
+   },
+   "bach-bwv66.6": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "joplin-maple-leaf": {
+    "status": "ok",
+    "OMR-ED": 961,
+    "pred_symbols": 1999,
+    "gt_symbols": 1282,
+    "OMR-NED": 0.29289850655288024
+   },
+   "schoenberg-op19-2": {
+    "status": "ok",
+    "OMR-ED": 503,
+    "pred_symbols": 585,
+    "gt_symbols": 457,
+    "OMR-NED": 0.48272552783109407
+   },
+   "beethoven-grosse-fuge": {
+    "status": "ok",
+    "OMR-ED": 242,
+    "pred_symbols": 922,
+    "gt_symbols": 816,
+    "OMR-NED": 0.13924050632911392
+   },
+   "mozart-k155-2": {
+    "status": "ok",
+    "OMR-ED": 471,
+    "pred_symbols": 1073,
+    "gt_symbols": 679,
+    "OMR-NED": 0.2688356164383562
+   },
+   "beethoven-op18n1-1": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "haydn-op74n1-1": {
+    "status": "missing",
+    "OMR-NED": 1.0
+   },
+   "mozart-k458-1": {
+    "status": "ok",
+    "OMR-ED": 1083,
+    "pred_symbols": 1016,
+    "gt_symbols": 178,
+    "OMR-NED": 0.907035175879397
+   },
+   "chopin-mazurka06-2": {
+    "status": "ok",
+    "OMR-ED": 248,
+    "pred_symbols": 1138,
+    "gt_symbols": 1022,
+    "OMR-NED": 0.11481481481481481
+   },
+   "schubert-lindenbaum": {
+    "status": "ok",
+    "OMR-ED": 1393,
+    "pred_symbols": 1629,
+    "gt_symbols": 751,
+    "OMR-NED": 0.5852941176470589
+   },
+   "schumann-dichterliebe-2": {
+    "status": "ok",
+    "OMR-ED": 1367,
+    "pred_symbols": 1398,
+    "gt_symbols": 114,
+    "OMR-NED": 0.9041005291005291
+   },
+   "schumann-op41n1-3": {
+    "status": "ok",
+    "OMR-ED": 288,
+    "pred_symbols": 477,
+    "gt_symbols": 244,
+    "OMR-NED": 0.39944521497919555
+   },
+   "clara-polonaise-op1n1": {
+    "status": "ok",
+    "OMR-ED": 1269,
+    "pred_symbols": 2068,
+    "gt_symbols": 1600,
+    "OMR-NED": 0.34596510359869137
+   },
+   "clara-op17-3": {
+    "status": "ok",
+    "OMR-ED": 781,
+    "pred_symbols": 1154,
+    "gt_symbols": 859,
+    "OMR-NED": 0.3879781420765027
+   },
+   "weber-concertino": {
+    "status": "ok",
+    "OMR-ED": 1208,
+    "pred_symbols": 1213,
+    "gt_symbols": 13,
+    "OMR-NED": 0.9853181076672104
+   },
+   "cpebach-h186": {
+    "status": "ok",
+    "OMR-ED": 1056,
+    "pred_symbols": 1521,
+    "gt_symbols": 773,
+    "OMR-NED": 0.46033129904097647
+   },
+   "beach-prayer": {
+    "status": "ok",
+    "OMR-ED": 851,
+    "pred_symbols": 1442,
+    "gt_symbols": 703,
+    "OMR-NED": 0.3967365967365967
+   },
+   "handel-lascia": {
+    "status": "ok",
+    "OMR-ED": 1278,
+    "pred_symbols": 1430,
+    "gt_symbols": 244,
+    "OMR-NED": 0.7634408602150538
+   },
+   "luca-gloria": {
+    "status": "ok",
+    "OMR-ED": 1958,
+    "pred_symbols": 1170,
+    "gt_symbols": 806,
+    "OMR-NED": 0.9908906882591093
+   },
+   "aloha-oe": {
+    "status": "ok",
+    "OMR-ED": 227,
+    "pred_symbols": 743,
+    "gt_symbols": 545,
+    "OMR-NED": 0.17624223602484473
+   },
+   "verdi-la-donna": {
+    "status": "ok",
+    "OMR-ED": 3089,
+    "pred_symbols": 2185,
+    "gt_symbols": 1511,
+    "OMR-NED": 0.8357683982683982
+   },
+   "palestrina-agnus": {
+    "status": "ok",
+    "OMR-ED": 246,
+    "pred_symbols": 276,
+    "gt_symbols": 152,
+    "OMR-NED": 0.5747663551401869
+   },
+   "ryans-jig": {
+    "status": "ok",
+    "OMR-ED": 463,
+    "pred_symbols": 610,
+    "gt_symbols": 372,
+    "OMR-NED": 0.4714867617107943
+   },
+   "foster-leadsheet": {
+    "status": "ok",
+    "OMR-ED": 1247,
+    "pred_symbols": 1281,
+    "gt_symbols": 44,
+    "OMR-NED": 0.9411320754716981
+   },
+   "ryans-hornpipe": {
+    "status": "ok",
+    "OMR-ED": 382,
+    "pred_symbols": 531,
+    "gt_symbols": 372,
+    "OMR-NED": 0.4230343300110742
+   },
+   "oneills-tune": {
+    "status": "ok",
+    "OMR-ED": 421,
+    "pred_symbols": 566,
+    "gt_symbols": 291,
+    "OMR-NED": 0.4912485414235706
+   },
+   "airds-air": {
+    "status": "ok",
+    "OMR-ED": 98,
+    "pred_symbols": 219,
+    "gt_symbols": 199,
+    "OMR-NED": 0.23444976076555024
+   },
+   "essen-altdeu": {
+    "status": "ok",
+    "OMR-ED": 27,
+    "pred_symbols": 153,
+    "gt_symbols": 154,
+    "OMR-NED": 0.08794788273615635
+   },
+   "essen-ballad": {
+    "status": "ok",
+    "OMR-ED": 41,
+    "pred_symbols": 92,
+    "gt_symbols": 67,
+    "OMR-NED": 0.2578616352201258
+   }
+  },
+  "sheetly": {
+   "bach-bwv66.6": {
+    "status": "ok",
+    "OMR-ED": 96,
+    "pred_symbols": 434,
+    "gt_symbols": 424,
+    "OMR-NED": 0.11188811188811189
+   },
+   "repeats-melody": {
+    "status": "ok",
+    "OMR-ED": 85,
+    "pred_symbols": 307,
+    "gt_symbols": 298,
+    "OMR-NED": 0.14049586776859505
+   },
+   "schoenberg-op19-2": {
+    "status": "ok",
+    "OMR-ED": 206,
+    "pred_symbols": 585,
+    "gt_symbols": 447,
+    "OMR-NED": 0.1996124031007752
+   },
+   "mozart-k155-2": {
+    "status": "ok",
+    "OMR-ED": 334,
+    "pred_symbols": 1073,
+    "gt_symbols": 942,
+    "OMR-NED": 0.16575682382133994
+   },
+   "beethoven-op18n1-1": {
+    "status": "ok",
+    "OMR-ED": 357,
+    "pred_symbols": 952,
+    "gt_symbols": 805,
+    "OMR-NED": 0.20318725099601595
+   },
+   "mozart-k458-1": {
+    "status": "ok",
+    "OMR-ED": 361,
+    "pred_symbols": 1016,
+    "gt_symbols": 897,
+    "OMR-NED": 0.18870883429168844
+   },
+   "haydn-op74n1-1": {
+    "status": "ok",
+    "OMR-ED": 245,
+    "pred_symbols": 746,
+    "gt_symbols": 662,
+    "OMR-NED": 0.17400568181818182
+   },
+   "chopin-mazurka06-2": {
+    "status": "ok",
+    "OMR-ED": 304,
+    "pred_symbols": 1138,
+    "gt_symbols": 1044,
+    "OMR-NED": 0.13932172318973418
+   },
+   "beethoven-grosse-fuge": {
+    "status": "ok",
+    "OMR-ED": 251,
+    "pred_symbols": 922,
+    "gt_symbols": 749,
+    "OMR-NED": 0.15020945541591862
+   },
+   "schubert-lindenbaum": {
+    "status": "ok",
+    "OMR-ED": 1087,
+    "pred_symbols": 1629,
+    "gt_symbols": 1284,
+    "OMR-NED": 0.3731548232063165
+   },
+   "schumann-op41n1-3": {
+    "status": "ok",
+    "OMR-ED": 190,
+    "pred_symbols": 477,
+    "gt_symbols": 396,
+    "OMR-NED": 0.21764032073310424
+   },
+   "schumann-dichterliebe-2": {
+    "status": "ok",
+    "OMR-ED": 718,
+    "pred_symbols": 1398,
+    "gt_symbols": 898,
+    "OMR-NED": 0.3127177700348432
+   },
+   "fiddle-strathspey": {
+    "status": "ok",
+    "OMR-ED": 246,
+    "pred_symbols": 796,
+    "gt_symbols": 748,
+    "OMR-NED": 0.15932642487046633
+   },
+   "clara-op17-3": {
+    "status": "ok",
+    "OMR-ED": 485,
+    "pred_symbols": 1154,
+    "gt_symbols": 1049,
+    "OMR-NED": 0.22015433499773038
+   },
+   "weber-concertino": {
+    "status": "ok",
+    "OMR-ED": 2030,
+    "pred_symbols": 1213,
+    "gt_symbols": 1095,
+    "OMR-NED": 0.8795493934142115
+   },
+   "beach-prayer": {
+    "status": "ok",
+    "OMR-ED": 911,
+    "pred_symbols": 1442,
+    "gt_symbols": 668,
+    "OMR-NED": 0.4317535545023697
+   },
+   "handel-lascia": {
+    "status": "ok",
+    "OMR-ED": 989,
+    "pred_symbols": 1430,
+    "gt_symbols": 592,
+    "OMR-NED": 0.48911968348170126
+   },
+   "cpebach-h186": {
+    "status": "ok",
+    "OMR-ED": 1062,
+    "pred_symbols": 1521,
+    "gt_symbols": 1157,
+    "OMR-NED": 0.3965646004480956
+   },
+   "aloha-oe": {
+    "status": "ok",
+    "OMR-ED": 331,
+    "pred_symbols": 743,
+    "gt_symbols": 532,
+    "OMR-NED": 0.2596078431372549
+   },
+   "luca-gloria": {
+    "status": "ok",
+    "OMR-ED": 566,
+    "pred_symbols": 1170,
+    "gt_symbols": 678,
+    "OMR-NED": 0.30627705627705626
+   },
+   "palestrina-agnus": {
+    "status": "ok",
+    "OMR-ED": 49,
+    "pred_symbols": 276,
+    "gt_symbols": 271,
+    "OMR-NED": 0.08957952468007313
+   },
+   "ryans-hornpipe": {
+    "status": "ok",
+    "OMR-ED": 205,
+    "pred_symbols": 531,
+    "gt_symbols": 475,
+    "OMR-NED": 0.20377733598409542
+   },
+   "clara-polonaise-op1n1": {
+    "status": "ok",
+    "OMR-ED": 911,
+    "pred_symbols": 2068,
+    "gt_symbols": 1813,
+    "OMR-NED": 0.23473331615562998
+   },
+   "joplin-maple-leaf": {
+    "status": "ok",
+    "OMR-ED": 720,
+    "pred_symbols": 1999,
+    "gt_symbols": 1721,
+    "OMR-NED": 0.1935483870967742
+   },
+   "ryans-jig": {
+    "status": "ok",
+    "OMR-ED": 328,
+    "pred_symbols": 610,
+    "gt_symbols": 464,
+    "OMR-NED": 0.3054003724394786
+   },
+   "airds-air": {
+    "status": "ok",
+    "OMR-ED": 47,
+    "pred_symbols": 219,
+    "gt_symbols": 219,
+    "OMR-NED": 0.10730593607305935
+   },
+   "essen-altdeu": {
+    "status": "ok",
+    "OMR-ED": 11,
+    "pred_symbols": 153,
+    "gt_symbols": 142,
+    "OMR-NED": 0.03728813559322034
+   },
+   "foster-leadsheet": {
+    "status": "ok",
+    "OMR-ED": 1070,
+    "pred_symbols": 1281,
+    "gt_symbols": 219,
+    "OMR-NED": 0.7133333333333334
+   },
+   "essen-ballad": {
+    "status": "ok",
+    "OMR-ED": 8,
+    "pred_symbols": 92,
+    "gt_symbols": 84,
+    "OMR-NED": 0.045454545454545456
+   },
+   "oneills-tune": {
+    "status": "ok",
+    "OMR-ED": 279,
+    "pred_symbols": 566,
+    "gt_symbols": 475,
+    "OMR-NED": 0.2680115273775216
+   },
+   "verdi-la-donna": {
+    "status": "ok",
+    "OMR-ED": 1246,
+    "pred_symbols": 2185,
+    "gt_symbols": 1398,
+    "OMR-NED": 0.3477532793748256
+   }
+  }
+ }
+}

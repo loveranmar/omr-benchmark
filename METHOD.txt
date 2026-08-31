@@ -51,6 +51,26 @@ Layout
     clean31/<engine>/<piece>/p<N>.musicxml
     photo31/…                           same pieces, phone-photograph degradation
 
+OMR-NED (added 2026-08-31)
+    After public criticism from the maker of a competing engine — that strict
+    F1 ignores everything but pitched notes, and that the scorer is our own
+    code — the bundle also carries the established whole-notation metric,
+    OMR-NED (arXiv:2506.10488, ISMIR 2025; lower is better, 0.0 = perfect):
+
+        pip install musicdiff        # the reference implementation
+        python3 omr_ned.py .         # ~15 min; OMR_NED_WORKERS=8 to speed up
+
+        clean31  mean(all, missing=1.0)  sheetly 0.236  audiveris 0.216  oemer 0.734
+        photo31  mean(all, missing=1.0)  sheetly 0.260  audiveris 0.538  oemer 0.944
+
+    On clean renders Audiveris wins this metric — it reads slurs,
+    articulations, dynamics and ornaments that Sheetly does not (the exact
+    list: trysheetly.com/guides/supported-music-symbols). On photographs
+    Sheetly leads under both metrics. omr_ned.py contains no scoring logic
+    of ours: every comparison is musicdiff at default settings
+    (github.com/gregchapman-dev/musicdiff); per-piece numbers are in
+    omrned-results.json.
+
 Engines and dates
     sheetly     production recognition pipeline, run 2026-08-22
     audiveris   5.11.0, default settings, batch export, run 2026-07-15

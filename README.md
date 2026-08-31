@@ -59,6 +59,32 @@ A transcribed note counts as correct only when its **pitch**, its **onset within
 
 Most quoted OMR figures count pitches only, which is why they look so high: a transcription with perfect pitches and broken rhythm scores near 100% on a pitch measure and plays back as a different piece.
 
+## A second metric: OMR-NED
+
+After fair public criticism from the maker of Soundslice — that strict F1
+scores only pitched notes, and that the scorer is our own code when
+established metrics exist — the repository also carries **OMR-NED**
+([arXiv:2506.10488](https://arxiv.org/abs/2506.10488), ISMIR 2025), the
+whole-notation normalized edit distance. It is computed with the metric
+authors' own tool, [musicdiff](https://github.com/gregchapman-dev/musicdiff),
+at default settings; `omr_ned.py` contains no scoring logic of ours.
+
+```bash
+pip install musicdiff
+python3 omr_ned.py .        # ~15 min; OMR_NED_WORKERS=8 to parallelize
+```
+
+| Suite · OMR-NED, mean (missing = 1.0; lower is better) | Sheetly | Audiveris 5.11.0 | oemer 0.1.x |
+|---|---|---|---|
+| Clean renders (n = 31) | 0.236 | **0.216** | 0.734 |
+| Simulated phone photographs (n = 31) | **0.260** | 0.538 | 0.944 |
+
+On clean renders **Audiveris wins this metric** — it reads slurs,
+articulations, dynamics and ornaments that Sheetly does not
+([the exact list](https://www.trysheetly.com/guides/supported-music-symbols)).
+On photographs Sheetly leads under both metrics. Per-piece numbers are in
+`omrned-results.json`.
+
 ## Reproducing it
 
 ```bash
