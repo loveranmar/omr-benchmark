@@ -5,8 +5,8 @@
   </work>
   <identification>
     <encoding>
-<encoding-description>Transcribed by Stave</encoding-description><encoder>Stave</encoder></encoding>
-  <miscellaneous><miscellaneous-field name="stave:title-trusted">no</miscellaneous-field><miscellaneous-field name="stave:title-source">fallback</miscellaneous-field><miscellaneous-field name="stave:title-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:instrument-visible">no</miscellaneous-field><miscellaneous-field name="stave:instrument-source">none</miscellaneous-field><miscellaneous-field name="stave:instrument-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:pulse-visible">no</miscellaneous-field><miscellaneous-field name="stave:pulse-source">none</miscellaneous-field><miscellaneous-field name="stave:pulse-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:tempo-visible">no</miscellaneous-field><miscellaneous-field name="stave:tempo-source">none</miscellaneous-field><miscellaneous-field name="stave:tempo-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:warnings">LLM/vision passes are disabled in the offline pipeline.</miscellaneous-field></miscellaneous></identification>
+      <encoding-description>Transcribed by Sheetly</encoding-description><encoder>Sheetly</encoder></encoding>
+  <miscellaneous><miscellaneous-field name="sheetly:title-trusted">no</miscellaneous-field><miscellaneous-field name="sheetly:title-source">fallback</miscellaneous-field><miscellaneous-field name="sheetly:title-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:instrument-visible">no</miscellaneous-field><miscellaneous-field name="sheetly:instrument-source">none</miscellaneous-field><miscellaneous-field name="sheetly:instrument-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:pulse-visible">no</miscellaneous-field><miscellaneous-field name="sheetly:pulse-source">none</miscellaneous-field><miscellaneous-field name="sheetly:pulse-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:tempo-visible">no</miscellaneous-field><miscellaneous-field name="sheetly:tempo-source">none</miscellaneous-field><miscellaneous-field name="sheetly:tempo-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:warnings">LLM/vision passes are disabled in the offline pipeline.</miscellaneous-field></miscellaneous></identification>
   <defaults />
   <part-list>
     <score-part id="P1">
@@ -304,9 +304,7 @@
         <type>half</type>
         <dot />
         <staff>1</staff>
-        <notations>
-          <fermata />
-        </notations>
+        <notations />
       </note>
       <note>
         <pitch>
@@ -317,9 +315,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <staff>1</staff>
-        <notations>
-          <fermata />
-        </notations>
+        <notations />
       </note>
     </measure>
     <measure number="10">
@@ -545,9 +541,7 @@
         <voice>1</voice>
         <type>half</type>
         <staff>1</staff>
-        <notations>
-          <fermata />
-        </notations>
+        <notations />
       </note>
       <note>
         <pitch>
@@ -873,9 +867,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <staff>1</staff>
-        <notations>
-          <fermata />
-        </notations>
+        <notations />
       </note>
     </measure>
     <measure number="26">
@@ -1094,7 +1086,7 @@
       </note>
     </measure>
     <measure number="32">
-      <note>
+      <barline location="left"><ending number="1" type="start" /></barline><note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -1114,9 +1106,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <staff>1</staff>
-        <notations>
-          <fermata />
-        </notations>
+        <notations />
       </note>
       <note>
         <pitch>
@@ -1152,16 +1142,14 @@
         <voice>1</voice>
         <type>quarter</type>
         <staff>1</staff>
-        <notations>
-          <fermata />
-        </notations>
+        <notations />
       </note>
       <barline location="right">
-        <repeat direction="backward" />
+        <bar-style>light-heavy</bar-style><ending number="1" type="stop" /><repeat direction="backward" />
       </barline>
     </measure>
     <measure number="34">
-      <note>
+      <barline location="left"><ending number="2" type="start" /></barline><note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -1181,9 +1169,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <staff>1</staff>
-        <notations>
-          <fermata />
-        </notations>
+        <notations />
       </note>
       <note>
         <pitch>
@@ -1219,7 +1205,7 @@
       </note>
       <barline location="right">
         <bar-style>heavy-heavy</bar-style>
-      </barline>
+      <ending number="2" type="discontinue" /></barline>
     </measure>
   </part>
 </score-partwise>

@@ -12,11 +12,11 @@ takes ten to twenty-five seconds on a laptop, needs no dependencies beyond the P
 standard library, and prints:
 
     == clean31 ==
-      sheetly    strict F1  96.44%   median(all) 98.8%  median(transcribed) 98.8%  (31 of 31)
+      sheetly    strict F1  97.37%   median(all) 98.5%  median(transcribed) 98.5%  (31 of 31)
       audiveris  strict F1  88.43%   median(all) 93.6%  median(transcribed) 93.6%  (31 of 31)
       oemer      strict F1  38.45%   median(all) 44.3%  median(transcribed) 52.1%  (23 of 31)
     == photo31 ==
-      sheetly    strict F1  95.28%   median(all) 97.4%  median(transcribed) 97.4%  (31 of 31)
+      sheetly    strict F1  97.34%   median(all) 98.8%  median(transcribed) 98.8%  (31 of 31)
       audiveris  strict F1  50.43%   median(all) 51.4%  median(transcribed) 59.8%  (28 of 31)
       oemer      strict F1   9.81%   median(all)  0.0%  median(transcribed)  6.9%  (17 of 31)
 
@@ -60,19 +60,20 @@ OMR-NED (added 2026-08-31)
         pip install musicdiff        # the reference implementation
         python3 omr_ned.py .         # ~15 min; OMR_NED_WORKERS=8 to speed up
 
-        clean31  mean(all, missing=1.0)  sheetly 0.236  audiveris 0.216  oemer 0.734
-        photo31  mean(all, missing=1.0)  sheetly 0.260  audiveris 0.538  oemer 0.944
+        clean31  mean(all, missing=1.0)  sheetly 0.185  audiveris 0.216  oemer 0.734
+        photo31  mean(all, missing=1.0)  sheetly 0.185  audiveris 0.538  oemer 0.944
 
-    On clean renders Audiveris wins this metric — it reads slurs,
-    articulations, dynamics and ornaments that Sheetly does not (the exact
-    list: trysheetly.com/guides/supported-music-symbols). On photographs
-    Sheetly leads under both metrics. omr_ned.py contains no scoring logic
+    Sheetly leads both suites under this metric in the October 2026 run. In
+    the August run Audiveris led on clean renders (0.216 to Sheetly's 0.236)
+    because it read slurs, articulations, dynamics and ornaments that Sheetly
+    did not read then; what Sheetly reads now is listed at
+    trysheetly.com/guides/supported-music-symbols. omr_ned.py contains no scoring logic
     of ours: every comparison is musicdiff at default settings
     (github.com/gregchapman-dev/musicdiff); per-piece numbers are in
     omrned-results.json.
 
 Engines and dates
-    sheetly     production recognition pipeline, run 2026-08-22
+    sheetly     production recognition pipeline, run 2026-10-30 (earlier run 2026-08-22)
     audiveris   5.11.0, default settings, batch export, run 2026-07-15
     oemer       0.1.x,  default settings, run 2026-07-15
 

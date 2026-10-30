@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="OMR Benchmark — measured properly. Sheetly 96.4, Audiveris 88.4, oemer 38.5" width="900" />
+  <img src="assets/banner.png" alt="Measured properly. Strict F1 on clean scores: Sheetly 97.4, Audiveris 88.4, oemer 38.5; on phone photos 97.3, 50.4, 9.8" width="900" />
 </p>
 
 <h1 align="center">OMR Benchmark</h1>
@@ -36,12 +36,12 @@ Strict F1 at the note level, scoring page one of each piece — the pages every 
 
 | Suite | Sheetly | Audiveris 5.11.0 | oemer 0.1.x |
 |---|---|---|---|
-| 31 engraved pages | **96.44%** | 88.43% | 38.45% |
-| The same 31 as phone photographs | **95.28%** | 50.43% | 9.81% |
-| Drop from clean to photograph | −1.16 pts | −38.00 pts | −28.64 pts |
+| 31 engraved pages | **97.37%** | 88.43% | 38.45% |
+| The same 31 as phone photographs | **97.34%** | 50.43% | 9.81% |
+| Drop from clean to photograph | −0.03 pts | −38.00 pts | −28.64 pts |
 | Pieces with no usable output | 0 and 0 | 0 and 3 | 8 and 14 |
 
-On 60 systems cut from real scanned pages (OLiMPiC), Sheetly scored **90.3% mean / 99.2% median** with usable output on 60 of 60; Audiveris scored 57.6% / 64.4% on 50 of 60, or 69.2% / 74.4% over only the 50 it transcribed.
+On 60 systems cut from real scanned pages (OLiMPiC), Sheetly scored **92.3% mean / 99.3% median** with usable output on 60 of 60; Audiveris scored 57.6% / 64.4% on 50 of 60, or 69.2% / 74.4% over only the 50 it transcribed.
 
 Per-piece figures for all 122 scored items are in [`benchmark-results.json`](benchmark-results.json).
 
@@ -76,13 +76,13 @@ python3 omr_ned.py .        # ~15 min; OMR_NED_WORKERS=8 to parallelize
 
 | Suite · OMR-NED, mean (missing = 1.0; lower is better) | Sheetly | Audiveris 5.11.0 | oemer 0.1.x |
 |---|---|---|---|
-| Clean renders (n = 31) | 0.236 | **0.216** | 0.734 |
-| Simulated phone photographs (n = 31) | **0.260** | 0.538 | 0.944 |
+| Clean renders (n = 31) | **0.185** | 0.216 | 0.734 |
+| Simulated phone photographs (n = 31) | **0.185** | 0.538 | 0.944 |
 
-On clean renders **Audiveris wins this metric** — it reads slurs,
-articulations, dynamics and ornaments that Sheetly does not
-([the exact list](https://www.trysheetly.com/guides/supported-music-symbols)).
-On photographs Sheetly leads under both metrics. Per-piece numbers are in
+Sheetly leads both suites under this metric in the October 2026 run. In the
+August run **Audiveris led on clean renders** (0.216 to Sheetly's 0.236),
+because it read slurs, articulations, dynamics and ornaments that Sheetly did
+not read then ([what Sheetly reads now](https://www.trysheetly.com/guides/supported-music-symbols)). Per-piece numbers are in
 `omrned-results.json`.
 
 ## Reproducing it
@@ -131,7 +131,7 @@ Stated plainly, because a benchmark that only lists its strengths isn't one.
 
 - **Two of the three suites are ours.** We chose the pieces, which is also a way of choosing what not to test. OLiMPiC is the check on that.
 - **The photographs are simulated**, at the middle of three severities, and don't test resolution loss.
-- **Competitor runs are dated July 2026** on pinned versions unchanged since; the Sheetly run is August.
+- **Competitor runs are dated July 2026** on pinned versions unchanged since (still the latest releases); the Sheetly run is 30 October 2026. The August Sheetly files are in this repository's history.
 - **A zero is an absent file, not a log.** Where an engine produced nothing, that's represented by a missing file rather than captured stderr.
 - **One run per figure.** No averaging across repeats.
 - **PlayScore 2 and Halbestunde are absent** — neither can be driven over a batch of files and both paywall MusicXML export. That's the gap we'd most like closed; the test pages and protocol are published so anyone can run it by hand.

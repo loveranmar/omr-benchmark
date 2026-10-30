@@ -5,8 +5,8 @@
   </work>
   <identification>
     <encoding>
-<encoding-description>Transcribed by Stave</encoding-description><encoder>Stave</encoder></encoding>
-  <miscellaneous><miscellaneous-field name="stave:title-trusted">no</miscellaneous-field><miscellaneous-field name="stave:title-source">fallback</miscellaneous-field><miscellaneous-field name="stave:title-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:instrument-visible">no</miscellaneous-field><miscellaneous-field name="stave:instrument-source">none</miscellaneous-field><miscellaneous-field name="stave:instrument-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:pulse-visible">no</miscellaneous-field><miscellaneous-field name="stave:pulse-source">none</miscellaneous-field><miscellaneous-field name="stave:pulse-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:tempo-visible">no</miscellaneous-field><miscellaneous-field name="stave:tempo-source">none</miscellaneous-field><miscellaneous-field name="stave:tempo-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:warnings">LLM/vision passes are disabled in the offline pipeline.</miscellaneous-field></miscellaneous></identification>
+      <encoding-description>Transcribed by Sheetly</encoding-description><encoder>Sheetly</encoder></encoding>
+  <miscellaneous><miscellaneous-field name="sheetly:title-trusted">no</miscellaneous-field><miscellaneous-field name="sheetly:title-source">fallback</miscellaneous-field><miscellaneous-field name="sheetly:title-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:instrument-visible">no</miscellaneous-field><miscellaneous-field name="sheetly:instrument-source">none</miscellaneous-field><miscellaneous-field name="sheetly:instrument-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:pulse-visible">no</miscellaneous-field><miscellaneous-field name="sheetly:pulse-source">none</miscellaneous-field><miscellaneous-field name="sheetly:pulse-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:tempo-visible">no</miscellaneous-field><miscellaneous-field name="sheetly:tempo-source">none</miscellaneous-field><miscellaneous-field name="sheetly:tempo-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:warnings">LLM/vision passes are disabled in the offline pipeline.</miscellaneous-field></miscellaneous></identification>
   <defaults />
   <part-list>
     <score-part id="P1">
@@ -86,7 +86,7 @@
         <notations>
           <slur type="start" number="2" />
         </notations>
-      <beam number="1">begin</beam></note>
+      </note>
       <note>
         <pitch>
           <step>F</step>
@@ -100,7 +100,7 @@
         <notations>
           <slur type="start" number="2" />
         </notations>
-      <beam number="1">end</beam></note>
+      </note>
       <note>
         <pitch>
           <step>A</step>
@@ -111,7 +111,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      </note>
       <note>
         <pitch>
           <step>D</step>
@@ -122,7 +122,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -167,7 +167,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>A</step>
@@ -178,7 +178,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>B</step>
@@ -189,7 +189,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
     <measure number="2">
       <note>
@@ -285,7 +285,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      </note>
+      <beam number="1">begin</beam></note>
       <note>
         <chord />
         <pitch>
@@ -315,7 +315,7 @@
         <notations>
           <slur type="start" number="2" />
         </notations>
-      </note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -344,7 +344,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      </note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -358,7 +358,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>F</step>
@@ -370,7 +370,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <chord />
         <pitch>
@@ -396,7 +396,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>D</step>
@@ -421,7 +421,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      </note>
+      <beam number="1">end</beam></note>
       <note>
         <pitch>
           <step>F</step>
@@ -464,13 +464,13 @@
           <slur type="stop" number="2" />
         </notations>
       </note>
-      <note>
+      <backup><duration>2</duration></backup><note>
         <pitch>
           <step>B</step>
           <octave>2</octave>
         </pitch>
         <duration>2</duration>
-        <voice>5</voice>
+        <voice>6</voice>
         <type>quarter</type>
         <staff>2</staff>
         <notations>

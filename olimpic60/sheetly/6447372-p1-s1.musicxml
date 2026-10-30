@@ -5,8 +5,8 @@
   </work>
   <identification>
     <encoding>
-<encoding-description>Transcribed by Stave</encoding-description><encoder>Stave</encoder></encoding>
-  <miscellaneous><miscellaneous-field name="stave:title-trusted">no</miscellaneous-field><miscellaneous-field name="stave:title-source">fallback</miscellaneous-field><miscellaneous-field name="stave:title-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:instrument-visible">no</miscellaneous-field><miscellaneous-field name="stave:instrument-source">none</miscellaneous-field><miscellaneous-field name="stave:instrument-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:pulse-visible">yes</miscellaneous-field><miscellaneous-field name="stave:pulse-source">crop-cv</miscellaneous-field><miscellaneous-field name="stave:pulse-confidence">0.95</miscellaneous-field><miscellaneous-field name="stave:pulse">7/8</miscellaneous-field><miscellaneous-field name="stave:tempo-visible">no</miscellaneous-field><miscellaneous-field name="stave:tempo-source">none</miscellaneous-field><miscellaneous-field name="stave:tempo-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:warnings">LLM/vision passes are disabled in the offline pipeline.</miscellaneous-field></miscellaneous></identification>
+      <encoding-description>Transcribed by Sheetly</encoding-description><encoder>Sheetly</encoder></encoding>
+  <miscellaneous><miscellaneous-field name="sheetly:title-trusted">no</miscellaneous-field><miscellaneous-field name="sheetly:title-source">fallback</miscellaneous-field><miscellaneous-field name="sheetly:title-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:instrument-visible">no</miscellaneous-field><miscellaneous-field name="sheetly:instrument-source">none</miscellaneous-field><miscellaneous-field name="sheetly:instrument-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:pulse-visible">yes</miscellaneous-field><miscellaneous-field name="sheetly:pulse-source">crop-cv</miscellaneous-field><miscellaneous-field name="sheetly:pulse-confidence">0.95</miscellaneous-field><miscellaneous-field name="sheetly:pulse">7/8</miscellaneous-field><miscellaneous-field name="sheetly:tempo-visible">no</miscellaneous-field><miscellaneous-field name="sheetly:tempo-source">none</miscellaneous-field><miscellaneous-field name="sheetly:tempo-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:warnings">LLM/vision passes are disabled in the offline pipeline.</miscellaneous-field></miscellaneous></identification>
   <defaults />
   <part-list>
     <score-part id="P1">
@@ -49,21 +49,21 @@
       </attributes>
       <note>
         <rest />
-        <duration>2</duration>
+        <duration>4</duration>
         <voice>5</voice>
-        <type>eighth</type>
+        <type>quarter</type>
         <staff>2</staff>
         <notations />
       </note>
-      <backup><duration>2</duration></backup><note>
+      <backup><duration>4</duration></backup><note>
         <rest />
-        <duration>2</duration>
+        <duration>4</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>quarter</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">begin</beam></note>
-      <note>
+      </note>
+      <backup><duration>2</duration></backup><note>
         <pitch>
           <step>E</step>
           <alter>-1</alter>
@@ -78,7 +78,7 @@
             <staccato />
           </articulations>
         </notations>
-      <beam number="1">end</beam></note>
+      </note>
       <note>
         <rest />
         <duration>2</duration>
@@ -86,7 +86,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      </note>
       <backup><duration>2</duration></backup><note>
         <rest />
         <duration>2</duration>
@@ -94,7 +94,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      </note>
       <backup><duration>2</duration></backup><note>
         <pitch>
           <step>B</step>
@@ -121,7 +121,7 @@
             <staccato />
           </articulations>
         </notations>
-      <beam number="1">begin</beam></note>
+      </note>
       <backup><duration>2</duration></backup><note>
         <pitch>
           <step>E</step>
@@ -137,7 +137,7 @@
             <staccato />
           </articulations>
         </notations>
-      <beam number="1">end</beam></note>
+      </note>
       <note>
         <chord />
         <pitch>
@@ -185,7 +185,7 @@
         <notations>
           <slur type="start" number="1" />
         </notations>
-      </note>
+      <beam number="1">begin</beam></note>
       <backup><duration>1</duration></backup><note>
         <rest />
         <duration>4</duration>
@@ -204,7 +204,7 @@
         <type>16th</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>B</step>
@@ -236,7 +236,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      </note>
       <backup><duration>2</duration></backup><note>
         <pitch>
           <step>B</step>
@@ -250,7 +250,7 @@
         <notations>
           <slur type="stop" number="1" />
         </notations>
-      <beam number="1">end</beam></note>
+      </note>
     </measure>
     <measure number="2">
       <note>
@@ -261,67 +261,6 @@
         <staff>2</staff>
         <notations />
       </note>
-      <backup>
-        <duration>4</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>2</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <articulations>
-            <staccato />
-          </articulations>
-        </notations>
-      </note>
-      <backup>
-        <duration>2</duration>
-      </backup>
-      <note>
-        <rest />
-        <duration>4</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>1</staff>
-        <notations />
-      </note>
-      <backup>
-        <duration>2</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <voice>1</voice>
-        <type>quarter</type>
-        <dot />
-        <staff>1</staff>
-        <notations />
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations />
-      </note>
-      <backup>
-        <duration>2</duration>
-      </backup>
       <note>
         <pitch>
           <step>G</step>
@@ -349,6 +288,71 @@
       </note>
       <note>
         <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>5</voice>
+        <type>quarter</type>
+        <dot />
+        <staff>2</staff>
+        <notations />
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>5</voice>
+        <type>eighth</type>
+        <staff>2</staff>
+        <notations />
+      </note>
+    <backup><duration>14</duration></backup><note>
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <articulations>
+            <staccato />
+          </articulations>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot />
+        <staff>1</staff>
+        <notations />
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations />
+      </note>
+      <note>
+        <pitch>
           <step>E</step>
           <alter>-1</alter>
           <octave>4</octave>
@@ -360,39 +364,6 @@
         <staff>1</staff>
         <notations />
       </note>
-      <backup>
-        <duration>6</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>6</duration>
-        <voice>5</voice>
-        <type>quarter</type>
-        <dot />
-        <staff>2</staff>
-        <notations />
-      </note>
-      <backup>
-        <duration>6</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>6</voice>
-        <type>half</type>
-        <staff>2</staff>
-        <notations />
-      </note>
-      <backup>
-        <duration>2</duration>
-      </backup>
       <note>
         <pitch>
           <step>D</step>
@@ -429,7 +400,7 @@
         <type>16th</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>A</step>
@@ -441,7 +412,7 @@
         <type>16th</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">end</beam></note>
       <note>
         <pitch>
           <step>F</step>
@@ -454,23 +425,28 @@
         <notations>
           <slur type="stop" number="1" />
         </notations>
-      <beam number="1">end</beam></note>
-      <backup>
-        <duration>2</duration>
-      </backup>
-      <note>
+      </note>
+      <backup><duration>22</duration></backup><note>
+        <rest />
+        <duration>4</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <staff>1</staff>
+        <notations />
+      </note>
+      <forward><duration>6</duration></forward><note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>3</octave>
+          <octave>2</octave>
         </pitch>
-        <duration>2</duration>
-        <voice>5</voice>
-        <type>eighth</type>
+        <duration>8</duration>
+        <voice>6</voice>
+        <type>half</type>
         <staff>2</staff>
         <notations />
       </note>
-    </measure>
+      </measure>
     <measure number="3">
       <note>
         <pitch>

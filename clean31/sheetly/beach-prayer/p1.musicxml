@@ -5,8 +5,8 @@
   </work>
   <identification>
     <encoding>
-<encoding-description>Transcribed by Stave</encoding-description><encoder>Stave</encoder></encoding>
-  <miscellaneous><miscellaneous-field name="stave:title-trusted">no</miscellaneous-field><miscellaneous-field name="stave:title-source">fallback</miscellaneous-field><miscellaneous-field name="stave:title-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:instrument-visible">no</miscellaneous-field><miscellaneous-field name="stave:instrument-source">none</miscellaneous-field><miscellaneous-field name="stave:instrument-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:pulse-visible">no</miscellaneous-field><miscellaneous-field name="stave:pulse-source">none</miscellaneous-field><miscellaneous-field name="stave:pulse-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:tempo-visible">no</miscellaneous-field><miscellaneous-field name="stave:tempo-source">none</miscellaneous-field><miscellaneous-field name="stave:tempo-confidence">0.00</miscellaneous-field><miscellaneous-field name="stave:warnings">LLM/vision passes are disabled in the offline pipeline.</miscellaneous-field></miscellaneous></identification>
+      <encoding-description>Transcribed by Sheetly</encoding-description><encoder>Sheetly</encoder></encoding>
+  <miscellaneous><miscellaneous-field name="sheetly:title-trusted">no</miscellaneous-field><miscellaneous-field name="sheetly:title-source">fallback</miscellaneous-field><miscellaneous-field name="sheetly:title-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:instrument-visible">no</miscellaneous-field><miscellaneous-field name="sheetly:instrument-source">none</miscellaneous-field><miscellaneous-field name="sheetly:instrument-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:pulse-visible">no</miscellaneous-field><miscellaneous-field name="sheetly:pulse-source">none</miscellaneous-field><miscellaneous-field name="sheetly:pulse-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:tempo-visible">no</miscellaneous-field><miscellaneous-field name="sheetly:tempo-source">none</miscellaneous-field><miscellaneous-field name="sheetly:tempo-confidence">0.00</miscellaneous-field><miscellaneous-field name="sheetly:warnings">LLM/vision passes are disabled in the offline pipeline.</miscellaneous-field></miscellaneous></identification>
   <defaults />
   <part-list>
     <score-part id="P1">
@@ -516,7 +516,7 @@
         <notations>
           <slur type="start" number="1" />
         </notations>
-      </note>
+      <beam number="1">begin</beam></note>
       <note>
         <pitch>
           <step>D</step>
@@ -529,7 +529,7 @@
         <notations>
           <slur type="stop" number="1" />
         </notations>
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
     <measure number="3">
       <note>
@@ -579,7 +579,7 @@
         <notations>
           <slur type="start" number="1" />
         </notations>
-      </note>
+      <beam number="1">begin</beam></note>
       <note>
         <pitch>
           <step>G</step>
@@ -592,7 +592,7 @@
         <notations>
           <slur type="stop" number="1" />
         </notations>
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
     <measure number="4">
       <print new-system="yes" />
@@ -632,7 +632,7 @@
         <notations>
           <slur type="start" number="1" />
         </notations>
-      </note>
+      <beam number="1">begin</beam></note>
       <note>
         <pitch>
           <step>E</step>
@@ -646,7 +646,7 @@
         <notations>
           <slur type="stop" number="1" />
         </notations>
-      </note>
+      <beam number="1">end</beam></note>
       <note>
         <pitch>
           <step>D</step>
@@ -759,7 +759,7 @@
         <notations>
           <slur type="start" number="1" />
         </notations>
-      </note>
+      <beam number="1">begin</beam></note>
       <note>
         <pitch>
           <step>D</step>
@@ -772,7 +772,7 @@
         <notations>
           <slur type="stop" number="1" />
         </notations>
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
     <measure number="7">
       <note>
@@ -917,7 +917,7 @@
         <notations>
           <slur type="start" number="1" />
         </notations>
-      </note>
+      <beam number="1">begin</beam></note>
       <note>
         <pitch>
           <step>F</step>
@@ -930,7 +930,7 @@
         <notations>
           <slur type="stop" number="1" />
         </notations>
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
     <measure number="3">
       <note>
@@ -980,7 +980,7 @@
         <notations>
           <slur type="start" number="1" />
         </notations>
-      </note>
+      <beam number="1">begin</beam></note>
       <note>
         <pitch>
           <step>E</step>
@@ -994,7 +994,7 @@
         <notations>
           <slur type="stop" number="1" />
         </notations>
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
     <measure number="4">
       <print new-system="yes" />
@@ -1032,7 +1032,7 @@
         <notations>
           <slur type="start" number="1" />
         </notations>
-      </note>
+      <beam number="1">begin</beam></note>
       <note>
         <pitch>
           <step>E</step>
@@ -1046,7 +1046,7 @@
         <notations>
           <slur type="stop" number="1" />
         </notations>
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>F</step>
@@ -1059,7 +1059,7 @@
         <notations>
           <slur type="start" number="1" />
         </notations>
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>G</step>
@@ -1072,7 +1072,7 @@
         <notations>
           <slur type="stop" number="1" />
         </notations>
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
     <measure number="5">
       <note>
@@ -1148,7 +1148,7 @@
         <notations>
           <slur type="start" number="1" />
         </notations>
-      </note>
+      <beam number="1">begin</beam></note>
       <note>
         <pitch>
           <step>F</step>
@@ -1161,7 +1161,7 @@
         <notations>
           <slur type="stop" number="1" />
         </notations>
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
     <measure number="7">
       <note>
@@ -1211,7 +1211,7 @@
         <notations>
           <slur type="start" number="1" />
         </notations>
-      </note>
+      <beam number="1">begin</beam></note>
       <note>
         <pitch>
           <step>A</step>
@@ -1224,7 +1224,7 @@
         <notations>
           <slur type="stop" number="1" />
         </notations>
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
   </part>
   <part id="P4">
@@ -1588,7 +1588,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      </note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -1599,7 +1599,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      </note>
       <note>
         <pitch>
           <step>B</step>
@@ -1611,7 +1611,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>G</step>
@@ -1622,7 +1622,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -1637,7 +1637,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">begin</beam></note>
       <note>
         <pitch>
           <step>B</step>
@@ -1649,7 +1649,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">end</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -1689,7 +1689,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">begin</beam></note>
       <note>
         <pitch>
           <step>B</step>
@@ -1701,7 +1701,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -1716,7 +1716,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>G</step>
@@ -1727,7 +1727,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -1742,7 +1742,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>B</step>
@@ -1754,7 +1754,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">end</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -1783,7 +1783,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      </note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -1809,7 +1809,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -1824,7 +1824,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>G</step>
@@ -1835,7 +1835,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -1850,7 +1850,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>B</step>
@@ -1877,7 +1877,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">end</beam></note>
       <note>
         <pitch>
           <step>F</step>
@@ -1888,7 +1888,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -1914,7 +1914,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -1929,7 +1929,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>E</step>
@@ -1941,7 +1941,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -1955,7 +1955,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>F</step>
@@ -1980,7 +1980,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
     <measure number="3">
       <note>
@@ -1993,7 +1993,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      </note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2020,7 +2020,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2035,7 +2035,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>E</step>
@@ -2047,7 +2047,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2061,7 +2061,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>F</step>
@@ -2086,7 +2086,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">end</beam></note>
       <note>
         <pitch>
           <step>E</step>
@@ -2098,7 +2098,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2124,7 +2124,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2139,7 +2139,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>F</step>
@@ -2150,7 +2150,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2164,7 +2164,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>G</step>
@@ -2190,7 +2190,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
     <measure number="4">
       <print new-system="yes" />
@@ -2205,7 +2205,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      </note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2231,7 +2231,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2246,7 +2246,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>A</step>
@@ -2258,7 +2258,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2272,7 +2272,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>E</step>
@@ -2299,7 +2299,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">end</beam></note>
       <note>
         <pitch>
           <step>A</step>
@@ -2311,7 +2311,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2336,7 +2336,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2351,7 +2351,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>A</step>
@@ -2363,7 +2363,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2377,7 +2377,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>D</step>
@@ -2403,7 +2403,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
     <measure number="5">
       <note>
@@ -2416,7 +2416,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      </note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2442,7 +2442,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2457,7 +2457,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>A</step>
@@ -2469,7 +2469,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2483,7 +2483,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>D</step>
@@ -2509,7 +2509,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">end</beam></note>
       <note>
         <pitch>
           <step>B</step>
@@ -2521,7 +2521,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2546,7 +2546,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2561,7 +2561,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>A</step>
@@ -2572,7 +2572,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2587,7 +2587,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>E</step>
@@ -2614,7 +2614,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
     <measure number="6">
       <note>
@@ -2628,7 +2628,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      </note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2653,7 +2653,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2668,7 +2668,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>G</step>
@@ -2679,7 +2679,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2694,7 +2694,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>C</step>
@@ -2720,7 +2720,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">end</beam></note>
       <note>
         <pitch>
           <step>F</step>
@@ -2731,7 +2731,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2756,7 +2756,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2771,7 +2771,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>E</step>
@@ -2783,7 +2783,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2797,7 +2797,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>F</step>
@@ -2822,7 +2822,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
     <measure number="7">
       <note>
@@ -2835,7 +2835,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      </note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2860,7 +2860,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2874,7 +2874,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>F</step>
@@ -2885,7 +2885,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2899,7 +2899,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>B</step>
@@ -2924,7 +2924,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">end</beam></note>
       <note>
         <pitch>
           <step>E</step>
@@ -2936,7 +2936,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">begin</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2961,7 +2961,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -2975,7 +2975,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>E</step>
@@ -2987,7 +2987,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <notations />
-      <beam number="1">end</beam></note>
+      <beam number="1">continue</beam></note>
       <backup>
         <duration>1</duration>
       </backup>
@@ -3001,7 +3001,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      <beam number="1">begin</beam></note>
+      <beam number="1">continue</beam></note>
       <note>
         <pitch>
           <step>C</step>
@@ -3026,7 +3026,7 @@
         <type>eighth</type>
         <staff>2</staff>
         <notations />
-      </note>
+      <beam number="1">end</beam></note>
     </measure>
   </part>
 </score-partwise>
