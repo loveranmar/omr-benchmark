@@ -89,7 +89,7 @@ not read then ([what Sheetly reads now](https://www.trysheetly.com/guides/suppor
 
 ```bash
 # Clone the repository
-git clone https://github.com/loveranmar/omr-benchmark.git
+git clone https://github.com/officalsheetly/omr-benchmark.git
 cd omr-benchmark
 
 # Reproduce the published table — Python 3, no install, no dependencies
@@ -147,5 +147,5 @@ The transcriptions in `olimpic60/` are derived from OLiMPiC, which is CC BY-SA 4
 ---
 
 <p align="center">
-  Built by <a href="https://github.com/loveranmar">@loveranmar</a>
+  Built by <a href="https://www.trysheetly.com">Sheetly</a>
 </p>
