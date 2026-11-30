@@ -1,28 +1,16 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Measured properly. Strict F1 on clean scores: Sheetly 97.4, Audiveris 88.4, oemer 38.5; on phone photos 97.3, 50.4, 9.8" width="900" />
-</p>
+# OMR Benchmark
 
-<p align="center">
-  <img src="assets/sheetly-icon.png" alt="Sheetly" width="72" height="72">
-</p>
+![Measured properly. Strict F1 on clean scores: Sheetly 97.4, Audiveris 88.4, oemer 38.5; on phone photos 97.3, 50.4, 9.8](assets/banner.png)
 
-<h1 align="center">OMR Benchmark</h1>
+**Every input, every engine's raw output, and the scorer — so the accuracy numbers can be recomputed instead of believed.**
 
-<p align="center">
-  <strong>Every input, every engine's raw output, and the scorer — so the accuracy numbers can be recomputed instead of believed.</strong>
-</p>
+[Published results and method](https://www.trysheetly.com/compare/omr-benchmark)
 
-<p align="center">
-  <a href="https://www.trysheetly.com/compare/omr-benchmark">Published results and method</a>
-</p>
-
-<p align="center">
-  <img alt="License CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-blue" />
-  <img alt="Python 3, no dependencies" src="https://img.shields.io/badge/python-3.x%20%C2%B7%20stdlib%20only-3776AB" />
-  <img alt="91 pages" src="https://img.shields.io/badge/pages-31%20engraved%20%2B%2060%20scanned-brightgreen" />
-  <img alt="3 engines" src="https://img.shields.io/badge/engines-3-orange" />
-  <img alt="Reproduce in one command" src="https://img.shields.io/badge/reproduce-1%20command%20%C2%B7%20~10s-success" />
-</p>
+![License CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-blue)
+![Python 3, no dependencies](https://img.shields.io/badge/python-3.x%20%C2%B7%20stdlib%20only-3776AB)
+![91 pages](https://img.shields.io/badge/pages-31%20engraved%20%2B%2060%20scanned-brightgreen)
+![3 engines](https://img.shields.io/badge/engines-3-orange)
+![Reproduce in one command](https://img.shields.io/badge/reproduce-1%20command%20%C2%B7%20~10s-success)
 
 ---
 
@@ -150,6 +138,4 @@ The transcriptions in `olimpic60/` are derived from OLiMPiC, which is CC BY-SA 4
 
 ---
 
-<p align="center">
-  Built by <a href="https://www.trysheetly.com">Sheetly</a>
-</p>
+Built by [Sheetly](https://www.trysheetly.com).
