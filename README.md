@@ -2,6 +2,10 @@
   <img src="assets/banner.png" alt="Measured properly. Strict F1 on clean scores: Sheetly 97.4, Audiveris 88.4, oemer 38.5; on phone photos 97.3, 50.4, 9.8" width="900" />
 </p>
 
+<p align="center">
+  <img src="assets/sheetly-icon.png" alt="Sheetly" width="72" height="72">
+</p>
+
 <h1 align="center">OMR Benchmark</h1>
 
 <p align="center">
